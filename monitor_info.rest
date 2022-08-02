@@ -1,6 +1,7 @@
 .. Document meta
 
 
+
 .. |antsibull-internal-nbsp| unicode:: 0xA0
     :trim:
 
@@ -222,7 +223,7 @@ Examples
 
 Return Values
 -------------
-Common return values are documented :ref:`here <common_return_values>`, the following are the fields unique to this module:
+
 
 .. raw:: html
 
@@ -259,7 +260,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The accepted status codes of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> ["200-299"]</p>
     </div></td>
@@ -274,7 +275,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>True if upside down mode is active.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> true</p>
     </div></td>
@@ -289,7 +290,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The auth domain of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
@@ -304,7 +305,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The auth method of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> ""</p>
     </div></td>
@@ -319,7 +320,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The auth workstation of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
@@ -334,7 +335,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The basic auth pass of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
@@ -349,7 +350,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The basic auth user of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
@@ -364,7 +365,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>True if certificate expiry notification is enabled.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> false</p>
     </div></td>
@@ -379,7 +380,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The database query of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
@@ -394,7 +395,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The dns last result of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
@@ -409,7 +410,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The dns resolve server of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "1.1.1.1"</p>
     </div></td>
@@ -424,7 +425,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The dns resolve type of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "A"</p>
     </div></td>
@@ -439,7 +440,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The heartbeat interval of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 60</p>
     </div></td>
@@ -454,7 +455,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The heartbeat retry interval of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 60</p>
     </div></td>
@@ -469,7 +470,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The hostname of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
@@ -484,7 +485,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The http body of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
@@ -499,7 +500,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The http headers of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
@@ -514,7 +515,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The http method of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "GET"</p>
     </div></td>
@@ -529,7 +530,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The id of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 1</p>
     </div></td>
@@ -544,7 +545,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>True if ignore tls error is enabled.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> false</p>
     </div></td>
@@ -559,7 +560,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The keyword of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
@@ -574,7 +575,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The max redirects of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 10</p>
     </div></td>
@@ -589,7 +590,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The mqtt password of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
@@ -604,7 +605,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The mqtt success message of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
@@ -619,7 +620,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The mqtt topic of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
@@ -634,7 +635,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The mqtt username of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
@@ -649,7 +650,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The name of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "test"</p>
     </div></td>
@@ -665,7 +666,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The notification ids of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> []</p>
     </div></td>
@@ -680,7 +681,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The port of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 53</p>
     </div></td>
@@ -695,7 +696,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The proxy id of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
@@ -710,7 +711,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The push token of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
@@ -725,7 +726,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The retries of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 0</p>
     </div></td>
@@ -740,7 +741,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The sqlserver connection string of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "Server=\u003chostname\u003e,\u003cport\u003e;Database=\u003cyour database\u003e;User Id=\u003cyour user id\u003e;Password=\u003cyour password\u003e;Encrypt=\u003ctrue/false\u003e;TrustServerCertificate=\u003cYes/No\u003e;Connection Timeout=\u003cint\u003e"</p>
     </div></td>
@@ -756,7 +757,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The tags of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> []</p>
     </div></td>
@@ -771,7 +772,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The type of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "http"</p>
     </div></td>
@@ -786,7 +787,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>True if upside down mode is enabled.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> false</p>
     </div></td>
@@ -801,7 +802,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The url of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "https://google.com"</p>
     </div></td>
@@ -816,7 +817,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>TODO</p>
+      <p>The weight of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 2000</p>
     </div></td>
