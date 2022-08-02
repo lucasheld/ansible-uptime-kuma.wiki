@@ -78,7 +78,7 @@ Requirements
 ------------
 The below requirements are needed on the host that executes this module.
 
-- uptime_kuma_api
+- uptime-kuma-api
 
 
 
@@ -247,6 +247,7 @@ Common return values are documented :ref:`here <common_return_values>`, the foll
     <td><div class="ansible-option-cell">
       <p>The monitors as list</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> [{"accepted_status_codes": ["200-299"], "active": true, "auth_domain": "None", "auth_method": "", "auth_workstation": "None", "basic_auth_pass": "None", "basic_auth_user": "None", "certificate_expiry_notification": false, "database_query": "None", "dns_last_result": "None", "dns_resolve_server": "1.1.1.1", "dns_resolve_type": "A", "heartbeat_interval": 60, "heartbeat_retry_interval": 60, "hostname": "None", "http_body": "None", "http_headers": "None", "http_method": "GET", "id": 1, "ignore_tls_error": false, "keyword": "None", "max_redirects": 10, "mqtt_password": "None", "mqtt_success_message": "None", "mqtt_topic": "None", "mqtt_username": "None", "name": "test", "notification_ids": {}, "port": 53, "proxy_id": "None", "pushToken": "None", "retries": 0, "sqlserver_connection_string": "Server=\u003chostname\u003e,\u003cport\u003e;Database=\u003cyour database\u003e;User Id=\u003cyour user id\u003e;Password=\u003cyour password\u003e;Encrypt=\u003ctrue/false\u003e;TrustServerCertificate=\u003cYes/No\u003e;Connection Timeout=\u003cint\u003e", "tags": [], "type_": "http", "upside_down_mode": false, "url": "https://google.com", "weight": 2000}]</p>
     </div></td>
   </tr>
   </tbody>
