@@ -42,13 +42,13 @@ lucasheld.uptime_kuma.login module -- Login to Uptime Kuma.
 .. Collection note
 
 .. note::
-    This module is part of the `lucasheld.uptime_kuma collection <https://galaxy.ansible.com/lucasheld/uptime_kuma>`_ (version 1.0.0).
+    This module is part of the `lucasheld.uptime_kuma collection <https://github.com/lucasheld/ansible-uptime-kuma>`_ (version 1.0.0).
 
     You might already have this collection installed if you are using the ``ansible`` package.
     It is not included in ``ansible-core``.
     To check whether it is installed, run :code:`ansible-galaxy collection list`.
 
-    To install it, use: :code:`ansible-galaxy collection install lucasheld.uptime_kuma`.
+    To install it, use: :code:`ansible-galaxy collection install git+https://github.com/lucasheld/ansible-uptime-kuma.git`.
 
     To use it in a playbook, specify: :code:`lucasheld.uptime_kuma.login`.
 
@@ -193,6 +193,38 @@ Examples
 
 
 .. Return values
+
+Return Values
+-------------
+
+
+.. raw:: html
+
+  <table class="colwidths-auto ansible-option-table docutils align-default" style="width: 100%">
+  <thead>
+  <tr class="row-odd">
+    <th class="head"><p>Key</p></th>
+    <th class="head"><p>Description</p></th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="return-token"></div>
+      <p class="ansible-option-title"><strong>token</strong></p>
+      <a class="ansibleOptionLink" href="#return-token" title="Permalink to this return value"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The login token.</p>
+      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
+    </div></td>
+  </tr>
+  </tbody>
+  </table>
+
 
 
 ..  Status (Presently only deprecated)
