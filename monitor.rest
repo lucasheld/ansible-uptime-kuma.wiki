@@ -1,6 +1,5 @@
 .. Document meta
 
-:orphan:
 
 .. |antsibull-internal-nbsp| unicode:: 0xA0
     :trim:
@@ -42,7 +41,7 @@ lucasheld.uptime_kuma.monitor module -- Manages monitors.
 .. Collection note
 
 .. note::
-    This module is part of the `lucasheld.uptime_kuma collection <https://galaxy.ansible.com/lucasheld/uptime_kuma>`_.
+    This module is part of the `lucasheld.uptime_kuma collection <https://galaxy.ansible.com/lucasheld/uptime_kuma>`_ (version 1.0.0).
 
     You might already have this collection installed if you are using the ``ansible`` package.
     It is not included in ``ansible-core``.
@@ -123,14 +122,26 @@ Parameters
       <a class="ansibleOptionLink" href="#parameter-api_password" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
-        / <span class="ansible-option-required">required</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>The Uptime Kuma Password.</p>
+      <p>The Uptime Kuma password.</p>
     </div></td>
   </tr>
   <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-api_token"></div>
+      <p class="ansible-option-title"><strong>api_token</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-api_token" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The Uptime Kuma login token.</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-api_url"></div>
       <p class="ansible-option-title"><strong>api_url</strong></p>
@@ -144,21 +155,20 @@ Parameters
       <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <span class="ansible-option-default">"http://127.0.0.1:3001"</span></p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-api_username"></div>
       <p class="ansible-option-title"><strong>api_username</strong></p>
       <a class="ansibleOptionLink" href="#parameter-api_username" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
-        / <span class="ansible-option-required">required</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>The Uptime Kuma Username.</p>
+      <p>The Uptime Kuma username.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-auth_domain"></div>
       <p class="ansible-option-title"><strong>auth_domain</strong></p>
@@ -171,7 +181,7 @@ Parameters
       <p>The auth domain of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-auth_method"></div>
       <p class="ansible-option-title"><strong>auth_method</strong></p>
@@ -190,7 +200,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-auth_pass"></div>
       <p class="ansible-option-title"><strong>auth_pass</strong></p>
@@ -203,7 +213,7 @@ Parameters
       <p>The auth pass of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-auth_user"></div>
       <p class="ansible-option-title"><strong>auth_user</strong></p>
@@ -216,7 +226,7 @@ Parameters
       <p>The auth user of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-auth_workstation"></div>
       <p class="ansible-option-title"><strong>auth_workstation</strong></p>
@@ -229,7 +239,7 @@ Parameters
       <p>The auth workstation of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-certificate_expiry_notification"></div>
       <p class="ansible-option-title"><strong>certificate_expiry_notification</strong></p>
@@ -247,7 +257,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-dns_resolve_server"></div>
       <p class="ansible-option-title"><strong>dns_resolve_server</strong></p>
@@ -260,7 +270,7 @@ Parameters
       <p>The dns resolve server of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-dns_resolve_type"></div>
       <p class="ansible-option-title"><strong>dns_resolve_type</strong></p>
@@ -273,7 +283,7 @@ Parameters
       <p>The dns resolve type of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-heartbeat_interval"></div>
       <p class="ansible-option-title"><strong>heartbeat_interval</strong></p>
@@ -286,7 +296,7 @@ Parameters
       <p>The heartbeat interval of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-heartbeat_retry_interval"></div>
       <p class="ansible-option-title"><strong>heartbeat_retry_interval</strong></p>
@@ -299,7 +309,7 @@ Parameters
       <p>The heartbeat retry interval of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-hostname"></div>
       <p class="ansible-option-title"><strong>hostname</strong></p>
@@ -312,7 +322,7 @@ Parameters
       <p>The hostname of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-http_body"></div>
       <p class="ansible-option-title"><strong>http_body</strong></p>
@@ -325,7 +335,7 @@ Parameters
       <p>The http body of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-http_headers"></div>
       <p class="ansible-option-title"><strong>http_headers</strong></p>
@@ -338,7 +348,7 @@ Parameters
       <p>The http headers of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-http_method"></div>
       <p class="ansible-option-title"><strong>http_method</strong></p>
@@ -351,7 +361,7 @@ Parameters
       <p>The http method of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-id"></div>
       <p class="ansible-option-title"><strong>id</strong></p>
@@ -364,7 +374,7 @@ Parameters
       <p>The id of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-ignore_tls_error"></div>
       <p class="ansible-option-title"><strong>ignore_tls_error</strong></p>
@@ -382,7 +392,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-keyword"></div>
       <p class="ansible-option-title"><strong>keyword</strong></p>
@@ -395,7 +405,7 @@ Parameters
       <p>The keyword of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-max_redirects"></div>
       <p class="ansible-option-title"><strong>max_redirects</strong></p>
@@ -408,7 +418,7 @@ Parameters
       <p>The max redirects of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-mqtt_password"></div>
       <p class="ansible-option-title"><strong>mqtt_password</strong></p>
@@ -421,7 +431,7 @@ Parameters
       <p>The mqtt password of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-mqtt_success_message"></div>
       <p class="ansible-option-title"><strong>mqtt_success_message</strong></p>
@@ -434,7 +444,7 @@ Parameters
       <p>The mqtt success message of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-mqtt_topic"></div>
       <p class="ansible-option-title"><strong>mqtt_topic</strong></p>
@@ -447,7 +457,7 @@ Parameters
       <p>The mqtt topic of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-mqtt_username"></div>
       <p class="ansible-option-title"><strong>mqtt_username</strong></p>
@@ -460,7 +470,7 @@ Parameters
       <p>The mqtt username of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-name"></div>
       <p class="ansible-option-title"><strong>name</strong></p>
@@ -473,7 +483,7 @@ Parameters
       <p>The name of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-notification_ids"></div>
       <p class="ansible-option-title"><strong>notification_ids</strong></p>
@@ -487,7 +497,7 @@ Parameters
       <p>The notification ids of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-notification_names"></div>
       <p class="ansible-option-title"><strong>notification_names</strong></p>
@@ -501,7 +511,7 @@ Parameters
       <p>The notification names of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-port"></div>
       <p class="ansible-option-title"><strong>port</strong></p>
@@ -514,7 +524,7 @@ Parameters
       <p>The port of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-proxy"></div>
       <p class="ansible-option-title"><strong>proxy</strong></p>
@@ -527,7 +537,7 @@ Parameters
       <p>The proxy of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-proxy/host"></div>
       <p class="ansible-option-title"><strong>host</strong></p>
@@ -540,7 +550,7 @@ Parameters
       <p>The host of the proxy.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-proxy/id"></div>
       <p class="ansible-option-title"><strong>id</strong></p>
@@ -553,7 +563,7 @@ Parameters
       <p>The id of the proxy.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-proxy/port"></div>
       <p class="ansible-option-title"><strong>port</strong></p>
@@ -567,7 +577,7 @@ Parameters
     </div></td>
   </tr>
 
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-retries"></div>
       <p class="ansible-option-title"><strong>retries</strong></p>
@@ -580,7 +590,7 @@ Parameters
       <p>The retries of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-sqlserver_connection_string"></div>
       <p class="ansible-option-title"><strong>sqlserver_connection_string</strong></p>
@@ -593,7 +603,7 @@ Parameters
       <p>The sqlserver connection string of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-sqlserver_query"></div>
       <p class="ansible-option-title"><strong>sqlserver_query</strong></p>
@@ -606,7 +616,7 @@ Parameters
       <p>The sqlserver query of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-state"></div>
       <p class="ansible-option-title"><strong>state</strong></p>
@@ -629,7 +639,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-type"></div>
       <p class="ansible-option-title"><strong>type</strong></p>
@@ -654,7 +664,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-upside_down_mode"></div>
       <p class="ansible-option-title"><strong>upside_down_mode</strong></p>
@@ -672,7 +682,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-url"></div>
       <p class="ansible-option-title"><strong>url</strong></p>
@@ -775,5 +785,15 @@ Authors
 
 .. Extra links
 
+Collection links
+~~~~~~~~~~~~~~~~
+
+.. raw:: html
+
+  <p class="ansible-links">
+    <a href="https://github.com/lucasheld/ansible-uptime-kuma/issues" aria-role="button" target="_blank" rel="noopener external">Issue Tracker</a>
+    <a href="https://github.com/lucasheld/ansible-uptime-kuma" aria-role="button" target="_blank" rel="noopener external">Repository (Sources)</a>
+  </p>
 
 .. Parsing errors
+

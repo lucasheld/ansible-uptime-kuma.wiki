@@ -1,6 +1,5 @@
 .. Document meta
 
-:orphan:
 
 .. |antsibull-internal-nbsp| unicode:: 0xA0
     :trim:
@@ -42,7 +41,7 @@ lucasheld.uptime_kuma.monitor_tag module -- Manages monitor tags.
 .. Collection note
 
 .. note::
-    This module is part of the `lucasheld.uptime_kuma collection <https://galaxy.ansible.com/lucasheld/uptime_kuma>`_.
+    This module is part of the `lucasheld.uptime_kuma collection <https://galaxy.ansible.com/lucasheld/uptime_kuma>`_ (version 1.0.0).
 
     You might already have this collection installed if you are using the ``ansible`` package.
     It is not included in ``ansible-core``.
@@ -109,14 +108,26 @@ Parameters
       <a class="ansibleOptionLink" href="#parameter-api_password" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
-        / <span class="ansible-option-required">required</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>The Uptime Kuma Password.</p>
+      <p>The Uptime Kuma password.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-api_token"></div>
+      <p class="ansible-option-title"><strong>api_token</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-api_token" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The Uptime Kuma login token.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-api_url"></div>
       <p class="ansible-option-title"><strong>api_url</strong></p>
@@ -130,21 +141,20 @@ Parameters
       <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <span class="ansible-option-default">"http://127.0.0.1:3001"</span></p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-api_username"></div>
       <p class="ansible-option-title"><strong>api_username</strong></p>
       <a class="ansibleOptionLink" href="#parameter-api_username" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
-        / <span class="ansible-option-required">required</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>The Uptime Kuma Username.</p>
+      <p>The Uptime Kuma username.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-monitor_id"></div>
       <p class="ansible-option-title"><strong>monitor_id</strong></p>
@@ -157,7 +167,7 @@ Parameters
       <p>The id of the monitor to which the tag should be assigned.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-monitor_name"></div>
       <p class="ansible-option-title"><strong>monitor_name</strong></p>
@@ -170,7 +180,7 @@ Parameters
       <p>The name of the monitor to which the tag should be assigned.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-state"></div>
       <p class="ansible-option-title"><strong>state</strong></p>
@@ -189,7 +199,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-tag_id"></div>
       <p class="ansible-option-title"><strong>tag_id</strong></p>
@@ -202,7 +212,7 @@ Parameters
       <p>The id of the tag that should be assigned.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-tag_name"></div>
       <p class="ansible-option-title"><strong>tag_name</strong></p>
@@ -215,7 +225,7 @@ Parameters
       <p>The name of the tag that should be assigned.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-value"></div>
       <p class="ansible-option-title"><strong>value</strong></p>
@@ -294,6 +304,15 @@ Authors
 
 .. Extra links
 
+Collection links
+~~~~~~~~~~~~~~~~
+
+.. raw:: html
+
+  <p class="ansible-links">
+    <a href="https://github.com/lucasheld/ansible-uptime-kuma/issues" aria-role="button" target="_blank" rel="noopener external">Issue Tracker</a>
+    <a href="https://github.com/lucasheld/ansible-uptime-kuma" aria-role="button" target="_blank" rel="noopener external">Repository (Sources)</a>
+  </p>
 
 .. Parsing errors
 
