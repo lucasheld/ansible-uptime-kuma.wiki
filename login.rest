@@ -35,8 +35,8 @@
 
 .. Title
 
-lucasheld.uptime_kuma.login module -- TODO
-++++++++++++++++++++++++++++++++++++++++++
+lucasheld.uptime_kuma.login module -- Login to Uptime Kuma.
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 .. Collection note
 
@@ -66,7 +66,7 @@ Synopsis
 
 .. Description
 
-- TODO
+- Login to Uptime Kuma and returns a token that can be used for future requests.
 
 
 .. Aliases
@@ -112,6 +112,7 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The Uptime Kuma password.</p>
+      <p>Only required if no <em>api_token</em> specified.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -125,6 +126,7 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The Uptime Kuma login token.</p>
+      <p>Only required if no <em>api_username</em> and <em>api_password</em> specified.</p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -152,6 +154,7 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The Uptime Kuma username.</p>
+      <p>Only required if no <em>api_token</em> specified.</p>
     </div></td>
   </tr>
   </tbody>

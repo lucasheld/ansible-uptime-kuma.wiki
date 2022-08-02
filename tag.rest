@@ -112,6 +112,7 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The Uptime Kuma password.</p>
+      <p>Only required if no <em>api_token</em> specified.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -125,6 +126,7 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The Uptime Kuma login token.</p>
+      <p>Only required if no <em>api_username</em> and <em>api_password</em> specified.</p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -152,6 +154,7 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The Uptime Kuma username.</p>
+      <p>Only required if no <em>api_token</em> specified.</p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -178,6 +181,7 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The id of the tag.</p>
+      <p>Only required if no <em>name</em> specified.</p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -191,6 +195,7 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The name of the tag.</p>
+      <p>Only required if no <em>id</em> specified.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
