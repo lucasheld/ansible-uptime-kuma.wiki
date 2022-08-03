@@ -251,9 +251,9 @@ Return Values
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/accepted_status_codes"></div>
-      <p class="ansible-option-title"><strong>accepted_status_codes</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/accepted_status_codes" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/accepted_statuscodes"></div>
+      <p class="ansible-option-title"><strong>accepted_statuscodes</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/accepted_statuscodes" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">list</span>
         / <span class="ansible-option-elements">elements=string</span>
@@ -282,9 +282,9 @@ Return Values
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/auth_domain"></div>
-      <p class="ansible-option-title"><strong>auth_domain</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/auth_domain" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/authDomain"></div>
+      <p class="ansible-option-title"><strong>authDomain</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/authDomain" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
@@ -297,9 +297,9 @@ Return Values
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/auth_method"></div>
-      <p class="ansible-option-title"><strong>auth_method</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/auth_method" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/authMethod"></div>
+      <p class="ansible-option-title"><strong>authMethod</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/authMethod" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
@@ -312,9 +312,9 @@ Return Values
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/auth_workstation"></div>
-      <p class="ansible-option-title"><strong>auth_workstation</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/auth_workstation" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/authWorkstation"></div>
+      <p class="ansible-option-title"><strong>authWorkstation</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/authWorkstation" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
@@ -357,24 +357,39 @@ Return Values
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/certificate_expiry_notification"></div>
-      <p class="ansible-option-title"><strong>certificate_expiry_notification</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/certificate_expiry_notification" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/body"></div>
+      <p class="ansible-option-title"><strong>body</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/body" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
-        <span class="ansible-option-type">boolean</span>
+        <span class="ansible-option-type">string</span>
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>True if certificate expiry notification is enabled.</p>
+      <p>The http body of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> false</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/database_query"></div>
-      <p class="ansible-option-title"><strong>database_query</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/database_query" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/databaseConnectionString"></div>
+      <p class="ansible-option-title"><strong>databaseConnectionString</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/databaseConnectionString" title="Permalink to this return value"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
+      <p>The sqlserver connection string of the monitor.</p>
+      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "Server=\u003chostname\u003e,\u003cport\u003e;Database=\u003cyour database\u003e;User Id=\u003cyour user id\u003e;Password=\u003cyour password\u003e;Encrypt=\u003ctrue/false\u003e;TrustServerCertificate=\u003cYes/No\u003e;Connection Timeout=\u003cint\u003e"</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="return-monitors/databaseQuery"></div>
+      <p class="ansible-option-title"><strong>databaseQuery</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/databaseQuery" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
@@ -385,7 +400,7 @@ Return Values
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-monitors/dns_last_result"></div>
       <p class="ansible-option-title"><strong>dns_last_result</strong></p>
@@ -400,7 +415,7 @@ Return Values
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-monitors/dns_resolve_server"></div>
       <p class="ansible-option-title"><strong>dns_resolve_server</strong></p>
@@ -415,7 +430,7 @@ Return Values
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "1.1.1.1"</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-monitors/dns_resolve_type"></div>
       <p class="ansible-option-title"><strong>dns_resolve_type</strong></p>
@@ -430,71 +445,26 @@ Return Values
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "A"</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
-    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/heartbeat_interval"></div>
-      <p class="ansible-option-title"><strong>heartbeat_interval</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/heartbeat_interval" title="Permalink to this return value"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">integer</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>The heartbeat interval of the monitor.</p>
-      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 60</p>
-    </div></td>
-  </tr>
   <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/heartbeat_retry_interval"></div>
-      <p class="ansible-option-title"><strong>heartbeat_retry_interval</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/heartbeat_retry_interval" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/expiryNotification"></div>
+      <p class="ansible-option-title"><strong>expiryNotification</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/expiryNotification" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
-        <span class="ansible-option-type">integer</span>
+        <span class="ansible-option-type">boolean</span>
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>The heartbeat retry interval of the monitor.</p>
+      <p>True if certificate expiry notification is enabled.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 60</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> false</p>
     </div></td>
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/hostname"></div>
-      <p class="ansible-option-title"><strong>hostname</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/hostname" title="Permalink to this return value"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>The hostname of the monitor.</p>
-      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
-    </div></td>
-  </tr>
-  <tr class="row-even">
-    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/http_body"></div>
-      <p class="ansible-option-title"><strong>http_body</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/http_body" title="Permalink to this return value"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>The http body of the monitor.</p>
-      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
-    </div></td>
-  </tr>
-  <tr class="row-odd">
-    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/http_headers"></div>
-      <p class="ansible-option-title"><strong>http_headers</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/http_headers" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/headers"></div>
+      <p class="ansible-option-title"><strong>headers</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/headers" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
@@ -507,17 +477,17 @@ Return Values
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/http_method"></div>
-      <p class="ansible-option-title"><strong>http_method</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/http_method" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/hostname"></div>
+      <p class="ansible-option-title"><strong>hostname</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/hostname" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>The http method of the monitor.</p>
+      <p>The hostname of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "GET"</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -537,9 +507,9 @@ Return Values
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/ignore_tls_error"></div>
-      <p class="ansible-option-title"><strong>ignore_tls_error</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/ignore_tls_error" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/ignoreTls"></div>
+      <p class="ansible-option-title"><strong>ignoreTls</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/ignoreTls" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">boolean</span>
       </p>
@@ -551,6 +521,21 @@ Return Values
     </div></td>
   </tr>
   <tr class="row-odd">
+    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="return-monitors/interval"></div>
+      <p class="ansible-option-title"><strong>interval</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/interval" title="Permalink to this return value"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">integer</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
+      <p>The heartbeat interval of the monitor.</p>
+      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 60</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-monitors/keyword"></div>
       <p class="ansible-option-title"><strong>keyword</strong></p>
@@ -565,11 +550,11 @@ Return Values
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/max_redirects"></div>
-      <p class="ansible-option-title"><strong>max_redirects</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/max_redirects" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/maxredirects"></div>
+      <p class="ansible-option-title"><strong>maxredirects</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/maxredirects" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">integer</span>
       </p>
@@ -580,11 +565,41 @@ Return Values
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 10</p>
     </div></td>
   </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="return-monitors/maxretries"></div>
+      <p class="ansible-option-title"><strong>maxretries</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/maxretries" title="Permalink to this return value"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">integer</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
+      <p>The retries of the monitor.</p>
+      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 0</p>
+    </div></td>
+  </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/mqtt_password"></div>
-      <p class="ansible-option-title"><strong>mqtt_password</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/mqtt_password" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/method"></div>
+      <p class="ansible-option-title"><strong>method</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/method" title="Permalink to this return value"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
+      <p>The http method of the monitor.</p>
+      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "GET"</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="return-monitors/mqttPassword"></div>
+      <p class="ansible-option-title"><strong>mqttPassword</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/mqttPassword" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
@@ -595,11 +610,11 @@ Return Values
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/mqtt_success_message"></div>
-      <p class="ansible-option-title"><strong>mqtt_success_message</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/mqtt_success_message" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/mqttSuccessMessage"></div>
+      <p class="ansible-option-title"><strong>mqttSuccessMessage</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/mqttSuccessMessage" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
@@ -610,11 +625,11 @@ Return Values
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/mqtt_topic"></div>
-      <p class="ansible-option-title"><strong>mqtt_topic</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/mqtt_topic" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/mqttTopic"></div>
+      <p class="ansible-option-title"><strong>mqttTopic</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/mqttTopic" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
@@ -625,11 +640,11 @@ Return Values
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/mqtt_username"></div>
-      <p class="ansible-option-title"><strong>mqtt_username</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/mqtt_username" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/mqttUsername"></div>
+      <p class="ansible-option-title"><strong>mqttUsername</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/mqttUsername" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
@@ -640,7 +655,7 @@ Return Values
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-monitors/name"></div>
       <p class="ansible-option-title"><strong>name</strong></p>
@@ -655,11 +670,11 @@ Return Values
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "test"</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/notification_ids"></div>
-      <p class="ansible-option-title"><strong>notification_ids</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/notification_ids" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/notificationIDList"></div>
+      <p class="ansible-option-title"><strong>notificationIDList</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/notificationIDList" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">list</span>
         / <span class="ansible-option-elements">elements=string</span>
@@ -668,10 +683,10 @@ Return Values
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p>The notification ids of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> []</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> [1, 3]</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-monitors/port"></div>
       <p class="ansible-option-title"><strong>port</strong></p>
@@ -686,11 +701,11 @@ Return Values
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 53</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/proxy_id"></div>
-      <p class="ansible-option-title"><strong>proxy_id</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/proxy_id" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/proxyId"></div>
+      <p class="ansible-option-title"><strong>proxyId</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/proxyId" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">integer</span>
       </p>
@@ -698,10 +713,10 @@ Return Values
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p>The proxy id of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 1</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-monitors/pushToken"></div>
       <p class="ansible-option-title"><strong>pushToken</strong></p>
@@ -716,34 +731,19 @@ Return Values
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "None"</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/retries"></div>
-      <p class="ansible-option-title"><strong>retries</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/retries" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/retryInterval"></div>
+      <p class="ansible-option-title"><strong>retryInterval</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/retryInterval" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">integer</span>
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>The retries of the monitor.</p>
+      <p>The heartbeat retry interval of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 0</p>
-    </div></td>
-  </tr>
-  <tr class="row-odd">
-    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/sqlserver_connection_string"></div>
-      <p class="ansible-option-title"><strong>sqlserver_connection_string</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/sqlserver_connection_string" title="Permalink to this return value"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>The sqlserver connection string of the monitor.</p>
-      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "Server=\u003chostname\u003e,\u003cport\u003e;Database=\u003cyour database\u003e;User Id=\u003cyour user id\u003e;Password=\u003cyour password\u003e;Encrypt=\u003ctrue/false\u003e;TrustServerCertificate=\u003cYes/No\u003e;Connection Timeout=\u003cint\u003e"</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 60</p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -779,9 +779,9 @@ Return Values
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-monitors/upside_down_mode"></div>
-      <p class="ansible-option-title"><strong>upside_down_mode</strong></p>
-      <a class="ansibleOptionLink" href="#return-monitors/upside_down_mode" title="Permalink to this return value"></a>
+      <div class="ansibleOptionAnchor" id="return-monitors/upsideDown"></div>
+      <p class="ansible-option-title"><strong>upsideDown</strong></p>
+      <a class="ansibleOptionLink" href="#return-monitors/upsideDown" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">boolean</span>
       </p>

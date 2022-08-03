@@ -160,15 +160,15 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-custom_css"></div>
-      <p class="ansible-option-title"><strong>custom_css</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-custom_css" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-customCSS"></div>
+      <p class="ansible-option-title"><strong>customCSS</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-customCSS" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>The custom_css of the status page.</p>
+      <p>The custom CSS of the status page.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -186,42 +186,42 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-domain_name_list"></div>
-      <p class="ansible-option-title"><strong>domain_name_list</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-domain_name_list" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-domainNameList"></div>
+      <p class="ansible-option-title"><strong>domainNameList</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-domainNameList" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">list</span>
         / <span class="ansible-option-elements">elements=string</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>The domain_name_list of the status page.</p>
+      <p>The domain name list of the status page.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-footer_text"></div>
-      <p class="ansible-option-title"><strong>footer_text</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-footer_text" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-footerText"></div>
+      <p class="ansible-option-title"><strong>footerText</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-footerText" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>The footer_text of the status page.</p>
+      <p>The footer text of the status page.</p>
     </div></td>
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-img_data_url"></div>
-      <p class="ansible-option-title"><strong>img_data_url</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-img_data_url" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-icon"></div>
+      <p class="ansible-option-title"><strong>icon</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-icon" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>The img_data_url of the status page.</p>
+      <p>The icon of the status page.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -322,9 +322,9 @@ Parameters
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-show_powered_by"></div>
-      <p class="ansible-option-title"><strong>show_powered_by</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-show_powered_by" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-showPoweredBy"></div>
+      <p class="ansible-option-title"><strong>showPoweredBy</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-showPoweredBy" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">boolean</span>
       </p>
@@ -340,9 +340,9 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-show_tags"></div>
-      <p class="ansible-option-title"><strong>show_tags</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-show_tags" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-showTags"></div>
+      <p class="ansible-option-title"><strong>showTags</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-showTags" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">boolean</span>
       </p>

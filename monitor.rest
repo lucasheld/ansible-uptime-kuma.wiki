@@ -104,9 +104,9 @@ Parameters
   <tbody>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-accepted_status_codes"></div>
-      <p class="ansible-option-title"><strong>accepted_status_codes</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-accepted_status_codes" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-accepted_statuscodes"></div>
+      <p class="ansible-option-title"><strong>accepted_statuscodes</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-accepted_statuscodes" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">list</span>
         / <span class="ansible-option-elements">elements=string</span>
@@ -174,9 +174,9 @@ Parameters
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-auth_domain"></div>
-      <p class="ansible-option-title"><strong>auth_domain</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-auth_domain" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-authDomain"></div>
+      <p class="ansible-option-title"><strong>authDomain</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-authDomain" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
@@ -187,9 +187,9 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-auth_method"></div>
-      <p class="ansible-option-title"><strong>auth_method</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-auth_method" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-authMethod"></div>
+      <p class="ansible-option-title"><strong>authMethod</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-authMethod" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
@@ -206,35 +206,9 @@ Parameters
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-auth_pass"></div>
-      <p class="ansible-option-title"><strong>auth_pass</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-auth_pass" title="Permalink to this option"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-cell">
-      <p>The auth pass of the monitor.</p>
-    </div></td>
-  </tr>
-  <tr class="row-even">
-    <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-auth_user"></div>
-      <p class="ansible-option-title"><strong>auth_user</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-auth_user" title="Permalink to this option"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-cell">
-      <p>The auth user of the monitor.</p>
-    </div></td>
-  </tr>
-  <tr class="row-odd">
-    <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-auth_workstation"></div>
-      <p class="ansible-option-title"><strong>auth_workstation</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-auth_workstation" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-authWorkstation"></div>
+      <p class="ansible-option-title"><strong>authWorkstation</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-authWorkstation" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
@@ -245,20 +219,67 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-certificate_expiry_notification"></div>
-      <p class="ansible-option-title"><strong>certificate_expiry_notification</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-certificate_expiry_notification" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-basic_auth_pass"></div>
+      <p class="ansible-option-title"><strong>basic_auth_pass</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-basic_auth_pass" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
-        <span class="ansible-option-type">boolean</span>
+        <span class="ansible-option-type">string</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>True if certificate expiry notification is enabled.</p>
-      <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
-      <ul class="simple">
-        <li><p><span class="ansible-option-choices-entry">no</span></p></li>
-        <li><p><span class="ansible-option-choices-entry">yes</span></p></li>
-      </ul>
+      <p>The auth pass of the monitor.</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-basic_auth_user"></div>
+      <p class="ansible-option-title"><strong>basic_auth_user</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-basic_auth_user" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The auth user of the monitor.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-body"></div>
+      <p class="ansible-option-title"><strong>body</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-body" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The http body of the monitor.</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-databaseConnectionString"></div>
+      <p class="ansible-option-title"><strong>databaseConnectionString</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-databaseConnectionString" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The sqlserver connection string of the monitor.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-databaseQuery"></div>
+      <p class="ansible-option-title"><strong>databaseQuery</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-databaseQuery" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The sqlserver query of the monitor.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -289,28 +310,33 @@ Parameters
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-heartbeat_interval"></div>
-      <p class="ansible-option-title"><strong>heartbeat_interval</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-heartbeat_interval" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-expiryNotification"></div>
+      <p class="ansible-option-title"><strong>expiryNotification</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-expiryNotification" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
-        <span class="ansible-option-type">integer</span>
+        <span class="ansible-option-type">boolean</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>The heartbeat interval of the monitor.</p>
+      <p>True if certificate expiry notification is enabled.</p>
+      <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
+      <ul class="simple">
+        <li><p><span class="ansible-option-choices-entry">no</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">yes</span></p></li>
+      </ul>
     </div></td>
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-heartbeat_retry_interval"></div>
-      <p class="ansible-option-title"><strong>heartbeat_retry_interval</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-heartbeat_retry_interval" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-headers"></div>
+      <p class="ansible-option-title"><strong>headers</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-headers" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
-        <span class="ansible-option-type">integer</span>
+        <span class="ansible-option-type">string</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>The heartbeat retry interval of the monitor.</p>
+      <p>The http headers of the monitor.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -328,45 +354,6 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-http_body"></div>
-      <p class="ansible-option-title"><strong>http_body</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-http_body" title="Permalink to this option"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-cell">
-      <p>The http body of the monitor.</p>
-    </div></td>
-  </tr>
-  <tr class="row-odd">
-    <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-http_headers"></div>
-      <p class="ansible-option-title"><strong>http_headers</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-http_headers" title="Permalink to this option"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-cell">
-      <p>The http headers of the monitor.</p>
-    </div></td>
-  </tr>
-  <tr class="row-even">
-    <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-http_method"></div>
-      <p class="ansible-option-title"><strong>http_method</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-http_method" title="Permalink to this option"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-cell">
-      <p>The http method of the monitor.</p>
-    </div></td>
-  </tr>
-  <tr class="row-odd">
-    <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-id"></div>
       <p class="ansible-option-title"><strong>id</strong></p>
       <a class="ansibleOptionLink" href="#parameter-id" title="Permalink to this option"></a>
@@ -379,11 +366,11 @@ Parameters
       <p>Only required if no <em>name</em> specified.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-ignore_tls_error"></div>
-      <p class="ansible-option-title"><strong>ignore_tls_error</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-ignore_tls_error" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-ignoreTls"></div>
+      <p class="ansible-option-title"><strong>ignoreTls</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-ignoreTls" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">boolean</span>
       </p>
@@ -395,6 +382,19 @@ Parameters
         <li><p><span class="ansible-option-choices-entry">no</span></p></li>
         <li><p><span class="ansible-option-choices-entry">yes</span></p></li>
       </ul>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-interval"></div>
+      <p class="ansible-option-title"><strong>interval</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-interval" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">integer</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The heartbeat interval of the monitor.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -412,22 +412,48 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-max_redirects"></div>
-      <p class="ansible-option-title"><strong>max_redirects</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-max_redirects" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-maxredirects"></div>
+      <p class="ansible-option-title"><strong>maxredirects</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-maxredirects" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">integer</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>The max redirects of the monitor.</p>
+      <p>The redirects of the monitor.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-mqtt_password"></div>
-      <p class="ansible-option-title"><strong>mqtt_password</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-mqtt_password" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-maxretries"></div>
+      <p class="ansible-option-title"><strong>maxretries</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-maxretries" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">integer</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The max retries of the monitor.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-method"></div>
+      <p class="ansible-option-title"><strong>method</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-method" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The http method of the monitor.</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-mqttPassword"></div>
+      <p class="ansible-option-title"><strong>mqttPassword</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-mqttPassword" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
@@ -438,9 +464,9 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-mqtt_success_message"></div>
-      <p class="ansible-option-title"><strong>mqtt_success_message</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-mqtt_success_message" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-mqttSuccessMessage"></div>
+      <p class="ansible-option-title"><strong>mqttSuccessMessage</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-mqttSuccessMessage" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
@@ -451,9 +477,9 @@ Parameters
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-mqtt_topic"></div>
-      <p class="ansible-option-title"><strong>mqtt_topic</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-mqtt_topic" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-mqttTopic"></div>
+      <p class="ansible-option-title"><strong>mqttTopic</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-mqttTopic" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
@@ -464,9 +490,9 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-mqtt_username"></div>
-      <p class="ansible-option-title"><strong>mqtt_username</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-mqtt_username" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-mqttUsername"></div>
+      <p class="ansible-option-title"><strong>mqttUsername</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-mqttUsername" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
@@ -491,20 +517,6 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-notification_ids"></div>
-      <p class="ansible-option-title"><strong>notification_ids</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-notification_ids" title="Permalink to this option"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">list</span>
-        / <span class="ansible-option-elements">elements=integer</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-cell">
-      <p>The notification ids of the monitor.</p>
-    </div></td>
-  </tr>
-  <tr class="row-odd">
-    <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-notification_names"></div>
       <p class="ansible-option-title"><strong>notification_names</strong></p>
       <a class="ansibleOptionLink" href="#parameter-notification_names" title="Permalink to this option"></a>
@@ -515,6 +527,22 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The notification names of the monitor.</p>
+      <p>Only required if <em>notificationIDList</em> not specified.</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-notificationIDList"></div>
+      <p class="ansible-option-title"><strong>notificationIDList</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-notificationIDList" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">list</span>
+        / <span class="ansible-option-elements">elements=integer</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The notification ids of the monitor.</p>
+      <p>Only required if <em>notification_names</em> not specified.</p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -554,22 +582,10 @@ Parameters
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p>The host of the proxy.</p>
+      <p>Only required if no <em>proxyId</em> specified.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
-    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-proxy/id"></div>
-      <p class="ansible-option-title"><strong>id</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-proxy/id" title="Permalink to this option"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">integer</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>The id of the proxy.</p>
-    </div></td>
-  </tr>
-  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-proxy/port"></div>
       <p class="ansible-option-title"><strong>port</strong></p>
@@ -580,46 +596,35 @@ Parameters
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p>The port of the proxy.</p>
+      <p>Only required if no <em>proxyId</em> specified.</p>
     </div></td>
   </tr>
 
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-retries"></div>
-      <p class="ansible-option-title"><strong>retries</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-retries" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-proxyId"></div>
+      <p class="ansible-option-title"><strong>proxyId</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-proxyId" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">integer</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>The retries of the monitor.</p>
-    </div></td>
-  </tr>
-  <tr class="row-even">
-    <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-sqlserver_connection_string"></div>
-      <p class="ansible-option-title"><strong>sqlserver_connection_string</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-sqlserver_connection_string" title="Permalink to this option"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-cell">
-      <p>The sqlserver connection string of the monitor.</p>
+      <p>The proxy id of the monitor.</p>
+      <p>Only required if no <em>proxy</em> specified.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-sqlserver_query"></div>
-      <p class="ansible-option-title"><strong>sqlserver_query</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-sqlserver_query" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-retryInterval"></div>
+      <p class="ansible-option-title"><strong>retryInterval</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-retryInterval" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
+        <span class="ansible-option-type">integer</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>The sqlserver query of the monitor.</p>
+      <p>The heartbeat retry interval of the monitor.</p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -672,9 +677,9 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-upside_down_mode"></div>
-      <p class="ansible-option-title"><strong>upside_down_mode</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-upside_down_mode" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-upsideDown"></div>
+      <p class="ansible-option-title"><strong>upsideDown</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-upsideDown" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">boolean</span>
       </p>

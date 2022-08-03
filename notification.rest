@@ -253,8 +253,8 @@ Examples
         name: Notification 1
         type: telegram
         default: false
-        telegram_bot_token: 1111
-        telegram_chat_id: 2222
+        telegramBotToken: 1111
+        telegramChatID: 2222
         state: present
 
     - name: Edit notification
@@ -265,8 +265,8 @@ Examples
         name: Notification 1
         type: telegram
         default: false
-        telegram_bot_token: 6666
-        telegram_chat_id: 7777
+        telegramBotToken: 6666
+        telegramChatID: 7777
         state: present
 
     - name: Remove notification

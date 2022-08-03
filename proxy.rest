@@ -178,9 +178,9 @@ Parameters
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-apply_existing"></div>
-      <p class="ansible-option-title"><strong>apply_existing</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-apply_existing" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-applyExisting"></div>
+      <p class="ansible-option-title"><strong>applyExisting</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-applyExisting" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">boolean</span>
       </p>
@@ -298,7 +298,6 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The protocol of the proxy.</p>
-      <p>Only required if no <em>id</em> specified.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
