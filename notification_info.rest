@@ -169,6 +169,7 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The id of the notification to inspect.</p>
+      <p>Only required if no <em>name</em> specified.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -182,6 +183,7 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The name of the notification to inspect.</p>
+      <p>Only required if no <em>id</em> specified.</p>
     </div></td>
   </tr>
   </tbody>
@@ -208,7 +210,7 @@ Examples
     
     - name: get all notifications
       lucasheld.uptime_kuma.notification_info:
-        api_url: http://192.168.1.10:3001
+        api_url: http://127.0.0.1:3001
         api_username: admin
         api_password: secret123
       register: result

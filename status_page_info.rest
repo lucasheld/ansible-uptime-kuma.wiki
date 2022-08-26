@@ -195,7 +195,7 @@ Examples
     
     - name: get all status_pages
       lucasheld.uptime_kuma.status_page_info:
-        api_url: http://192.168.1.10:3001
+        api_url: http://127.0.0.1:3001
         api_username: admin
         api_password: secret123
       register: result
@@ -325,6 +325,37 @@ Return Values
       <p>The id of the status page.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 4</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="return-status_pages/incident"></div>
+      <p class="ansible-option-title"><strong>incident</strong></p>
+      <a class="ansibleOptionLink" href="#return-status_pages/incident" title="Permalink to this return value"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">dictionary</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
+      <p>The incident of the status page.</p>
+      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> {"content": "sample content", "createdDate": "2022-08-26 12:07:00", "id": 2, "lastUpdatedDate": "None", "pin": 1, "style": "danger", "title": "sample title"}</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="return-status_pages/publicGroupList"></div>
+      <p class="ansible-option-title"><strong>publicGroupList</strong></p>
+      <a class="ansibleOptionLink" href="#return-status_pages/publicGroupList" title="Permalink to this return value"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">list</span>
+        / <span class="ansible-option-elements">elements=string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
+      <p>The public group list of the status page.</p>
+      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> [{"id": 5, "monitorList": [{"id": 18, "name": "sample monitor"}], "name": "Services", "weight": 1}]</p>
     </div></td>
   </tr>
   <tr class="row-odd">

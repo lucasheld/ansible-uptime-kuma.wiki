@@ -290,19 +290,91 @@ Parameters
 
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-monitors"></div>
-      <p class="ansible-option-title"><strong>monitors</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-monitors" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-publicGroupList"></div>
+      <p class="ansible-option-title"><strong>publicGroupList</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-publicGroupList" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">list</span>
         / <span class="ansible-option-elements">elements=string</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>The monitors of the status page.</p>
+      <p>The public group list of the status page.</p>
     </div></td>
   </tr>
   <tr class="row-even">
+    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-publicGroupList/monitorList"></div>
+      <p class="ansible-option-title"><strong>monitorList</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-publicGroupList/monitorList" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">list</span>
+        / <span class="ansible-option-elements">elements=string</span>
+        / <span class="ansible-option-required">required</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
+      <p>The monitor list of the group.</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-indent"></div><div class="ansible-option-indent"></div><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-publicGroupList/monitorList/id"></div>
+      <p class="ansible-option-title"><strong>id</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-publicGroupList/monitorList/id" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">integer</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
+      <p>The id of the monitor.</p>
+      <p>Only required if no <em>name</em> specified.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-indent"></div><div class="ansible-option-indent"></div><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-publicGroupList/monitorList/name"></div>
+      <p class="ansible-option-title"><strong>name</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-publicGroupList/monitorList/name" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
+      <p>The name of the monitor.</p>
+      <p>Only required if no <em>id</em> specified.</p>
+    </div></td>
+  </tr>
+
+  <tr class="row-odd">
+    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-publicGroupList/name"></div>
+      <p class="ansible-option-title"><strong>name</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-publicGroupList/name" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+        / <span class="ansible-option-required">required</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
+      <p>The name of the group.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-publicGroupList/weight"></div>
+      <p class="ansible-option-title"><strong>weight</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-publicGroupList/weight" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">integer</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
+      <p>The weight of the group.</p>
+    </div></td>
+  </tr>
+
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-published"></div>
       <p class="ansible-option-title"><strong>published</strong></p>
@@ -320,7 +392,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-showPoweredBy"></div>
       <p class="ansible-option-title"><strong>showPoweredBy</strong></p>
@@ -338,7 +410,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-showTags"></div>
       <p class="ansible-option-title"><strong>showTags</strong></p>
@@ -356,7 +428,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-slug"></div>
       <p class="ansible-option-title"><strong>slug</strong></p>
@@ -370,7 +442,7 @@ Parameters
       <p>The slug of the status page.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-state"></div>
       <p class="ansible-option-title"><strong>state</strong></p>
@@ -389,7 +461,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-theme"></div>
       <p class="ansible-option-title"><strong>theme</strong></p>
@@ -407,7 +479,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-title"></div>
       <p class="ansible-option-title"><strong>title</strong></p>
@@ -444,16 +516,16 @@ Examples
     
     - name: Add status page
       lucasheld.uptime_kuma.status_page:
-        api_url: http://192.168.1.10:3001
+        api_url: http://127.0.0.1:3001
         api_username: admin
         api_password: secret123
         slug: testslug
         title: testtitle
         state: present
 
-    - name: Edit status page
+    - name: Add status page with incident
       lucasheld.uptime_kuma.status_page:
-        api_url: http://192.168.1.10:3001
+        api_url: http://127.0.0.1:3001
         api_username: admin
         api_password: secret123
         slug: testslug
@@ -464,9 +536,22 @@ Examples
           style: info
         state: present
 
+    - name: Add status page with monitor
+      lucasheld.uptime_kuma.status_page:
+        api_url: http://127.0.0.1:3001
+        api_username: admin
+        api_password: secret123
+        slug: testslug
+        title: testtitle
+        publicGroupList:
+          - name: Services
+            weight: 1
+            monitorList:
+              - name: Monitor 1
+
     - name: Remove status page
       lucasheld.uptime_kuma.status_page:
-        api_url: http://192.168.1.10:3001
+        api_url: http://127.0.0.1:3001
         api_username: admin
         api_password: secret123
         slug: testslug

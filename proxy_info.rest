@@ -169,6 +169,8 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The host of the proxy to inspect.</p>
+      <p>Only required if no <em>id</em> specified.</p>
+      <p>Only valid in combination with <em>port</em>.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -182,6 +184,7 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The id of the proxy to inspect.</p>
+      <p>Only required if no <em>host</em> and <em>port</em> specified.</p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -195,6 +198,8 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The port of the proxy to inspect.</p>
+      <p>Only required if no <em>id</em> specified.</p>
+      <p>Only valid in combination with <em>host</em>.</p>
     </div></td>
   </tr>
   </tbody>
@@ -221,7 +226,7 @@ Examples
     
     - name: get all proxies
       lucasheld.uptime_kuma.proxy_info:
-        api_url: http://192.168.1.10:3001
+        api_url: http://127.0.0.1:3001
         api_username: admin
         api_password: secret123
       register: result
