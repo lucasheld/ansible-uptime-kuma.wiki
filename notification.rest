@@ -160,15 +160,15 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-default"></div>
-      <p class="ansible-option-title"><strong>default</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-default" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-applyExisting"></div>
+      <p class="ansible-option-title"><strong>applyExisting</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-applyExisting" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">boolean</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>True if the notification is the default.</p>
+      <p>True if the notification is applied to all existing monitors.</p>
       <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
       <ul class="simple">
         <li><p><span class="ansible-option-choices-entry">no</span></p></li>
@@ -192,6 +192,24 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-isDefault"></div>
+      <p class="ansible-option-title"><strong>isDefault</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-isDefault" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">boolean</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>True if the notification is the default.</p>
+      <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
+      <ul class="simple">
+        <li><p><span class="ansible-option-choices-entry">no</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">yes</span></p></li>
+      </ul>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-name"></div>
       <p class="ansible-option-title"><strong>name</strong></p>
       <a class="ansibleOptionLink" href="#parameter-name" title="Permalink to this option"></a>
@@ -204,7 +222,7 @@ Parameters
       <p>Only required if no <em>id</em> specified.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-state"></div>
       <p class="ansible-option-title"><strong>state</strong></p>
@@ -252,7 +270,8 @@ Examples
         api_password: secret123
         name: Notification 1
         type: telegram
-        default: false
+        isDefault: false
+        applyExisting: false
         telegramBotToken: 1111
         telegramChatID: 2222
         state: present
@@ -264,7 +283,8 @@ Examples
         api_password: secret123
         name: Notification 1
         type: telegram
-        default: false
+        isDefault: false
+        applyExisting: false
         telegramBotToken: 6666
         telegramChatID: 7777
         state: present
