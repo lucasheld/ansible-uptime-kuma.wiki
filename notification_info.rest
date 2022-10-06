@@ -42,7 +42,7 @@ lucasheld.uptime_kuma.notification_info module -- Retrieves facts about a notifi
 .. Collection note
 
 .. note::
-    This module is part of the `lucasheld.uptime_kuma collection <https://github.com/lucasheld/ansible-uptime-kuma>`_ (version 0.1.0).
+    This module is part of the `lucasheld.uptime_kuma collection <https://github.com/lucasheld/ansible-uptime-kuma>`_ (version 0.4.0).
 
     You might already have this collection installed if you are using the ``ansible`` package.
     It is not included in ``ansible-core``.
@@ -571,6 +571,34 @@ Return Values
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p>Feishu provider option.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is Feishu</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="return-notifications/freemobilePass"></div>
+      <p class="ansible-option-title"><strong>freemobilePass</strong></p>
+      <a class="ansibleOptionLink" href="#return-notifications/freemobilePass" title="Permalink to this return value"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
+      <p>FreeMobile provider option.</p>
+      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is FreeMobile</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="return-notifications/freemobileUser"></div>
+      <p class="ansible-option-title"><strong>freemobileUser</strong></p>
+      <a class="ansibleOptionLink" href="#return-notifications/freemobileUser" title="Permalink to this return value"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
+      <p>FreeMobile provider option.</p>
+      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is FreeMobile</p>
     </div></td>
   </tr>
   <tr class="row-even">
