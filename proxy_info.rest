@@ -36,7 +36,7 @@
 
 .. Title
 
-lucasheld.uptime_kuma.proxy_info module -- Retrieves facts about a proxy.
+lucasheld.uptime_kuma.proxy_info module -- Retrieves facts about proxies.
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 .. Collection note
@@ -67,7 +67,7 @@ Synopsis
 
 .. Description
 
-- Retrieves facts about a proxy.
+- Retrieves facts about proxies.
 
 
 .. Aliases

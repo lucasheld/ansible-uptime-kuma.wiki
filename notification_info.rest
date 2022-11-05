@@ -36,8 +36,8 @@
 
 .. Title
 
-lucasheld.uptime_kuma.notification_info module -- Retrieves facts about a notification.
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+lucasheld.uptime_kuma.notification_info module -- Retrieves facts about notifications.
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 .. Collection note
 
@@ -67,7 +67,7 @@ Synopsis
 
 .. Description
 
-- Retrieves facts about a notification.
+- Retrieves facts about notifications.
 
 
 .. Aliases

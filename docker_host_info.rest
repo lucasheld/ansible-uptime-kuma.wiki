@@ -36,8 +36,8 @@
 
 .. Title
 
-lucasheld.uptime_kuma.docker_host_info module -- Retrieves facts about a docker host.
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+lucasheld.uptime_kuma.docker_host_info module -- Retrieves facts about docker hosts.
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 .. Collection note
 
@@ -67,7 +67,7 @@ Synopsis
 
 .. Description
 
-- Retrieves facts about a docker host.
+- Retrieves facts about docker hosts.
 
 
 .. Aliases

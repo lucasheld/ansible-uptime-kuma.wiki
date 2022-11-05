@@ -36,8 +36,8 @@
 
 .. Title
 
-lucasheld.uptime_kuma.monitor_info module -- Retrieves facts about a monitor.
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+lucasheld.uptime_kuma.monitor_info module -- Retrieves facts about monitors.
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 .. Collection note
 
@@ -67,7 +67,7 @@ Synopsis
 
 .. Description
 
-- Retrieves facts about a monitor.
+- Retrieves facts about monitors.
 
 
 .. Aliases
