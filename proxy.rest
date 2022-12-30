@@ -298,6 +298,15 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The protocol of the proxy.</p>
+      <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
+      <ul class="simple">
+        <li><p><span class="ansible-option-choices-entry">https</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">http</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">socks</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">socks5</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">socks5h</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">socks4</span></p></li>
+      </ul>
     </div></td>
   </tr>
   <tr class="row-odd">

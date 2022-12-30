@@ -1,0 +1,468 @@
+.. Document meta
+
+
+
+.. |antsibull-internal-nbsp| unicode:: 0xA0
+    :trim:
+
+.. role:: ansible-attribute-support-label
+.. role:: ansible-attribute-support-property
+.. role:: ansible-attribute-support-full
+.. role:: ansible-attribute-support-partial
+.. role:: ansible-attribute-support-none
+.. role:: ansible-attribute-support-na
+.. role:: ansible-option-type
+.. role:: ansible-option-elements
+.. role:: ansible-option-required
+.. role:: ansible-option-versionadded
+.. role:: ansible-option-aliases
+.. role:: ansible-option-choices
+.. role:: ansible-option-choices-entry
+.. role:: ansible-option-default
+.. role:: ansible-option-default-bold
+.. role:: ansible-option-configuration
+.. role:: ansible-option-returned-bold
+.. role:: ansible-option-sample-bold
+
+.. Anchors
+
+.. _ansible_collections.lucasheld.uptime_kuma.maintenance_module:
+
+.. Anchors: short name for ansible.builtin
+
+.. Anchors: aliases
+
+
+
+.. Title
+
+lucasheld.uptime_kuma.maintenance module -- Manages maintenances.
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+.. Collection note
+
+.. note::
+    This module is part of the `lucasheld.uptime_kuma collection <https://github.com/lucasheld/ansible-uptime-kuma>`_ (version 0.4.0).
+
+    You might already have this collection installed if you are using the ``ansible`` package.
+    It is not included in ``ansible-core``.
+    To check whether it is installed, run :code:`ansible-galaxy collection list`.
+
+    To install it, use: :code:`ansible-galaxy collection install git+https://github.com/lucasheld/ansible-uptime-kuma.git`.
+
+    To use it in a playbook, specify: :code:`lucasheld.uptime_kuma.maintenance`.
+
+.. version_added
+
+
+.. contents::
+   :local:
+   :depth: 1
+
+.. Deprecated
+
+
+Synopsis
+--------
+
+.. Description
+
+- Manages maintenances.
+
+
+.. Aliases
+
+
+.. Requirements
+
+Requirements
+------------
+The below requirements are needed on the host that executes this module.
+
+- uptime-kuma-api
+
+
+
+
+
+
+.. Options
+
+Parameters
+----------
+
+
+.. raw:: html
+
+  <table class="colwidths-auto ansible-option-table docutils align-default" style="width: 100%">
+  <thead>
+  <tr class="row-odd">
+    <th class="head"><p>Parameter</p></th>
+    <th class="head"><p>Comments</p></th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-active"></div>
+      <p class="ansible-option-title"><strong>active</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-active" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">boolean</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>True if the maintenance is active.</p>
+      <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
+      <ul class="simple">
+        <li><p><span class="ansible-option-choices-entry">no</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">yes</span></p></li>
+      </ul>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-api_password"></div>
+      <p class="ansible-option-title"><strong>api_password</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-api_password" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The Uptime Kuma password.</p>
+      <p>Only required if no <em>api_token</em> specified and authentication is enabled.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-api_token"></div>
+      <p class="ansible-option-title"><strong>api_token</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-api_token" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The Uptime Kuma login token.</p>
+      <p>Only required if no <em>api_username</em> and <em>api_password</em> specified and authentication is enabled.</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-api_url"></div>
+      <p class="ansible-option-title"><strong>api_url</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-api_url" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The Uptime Kuma URL.</p>
+      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <span class="ansible-option-default">"http://127.0.0.1:3001"</span></p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-api_username"></div>
+      <p class="ansible-option-title"><strong>api_username</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-api_username" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The Uptime Kuma username.</p>
+      <p>Only required if no <em>api_token</em> specified and authentication is enabled.</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-dateRange"></div>
+      <p class="ansible-option-title"><strong>dateRange</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-dateRange" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">list</span>
+        / <span class="ansible-option-elements">elements=string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The date range of the maintenance.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-daysOfMonth"></div>
+      <p class="ansible-option-title"><strong>daysOfMonth</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-daysOfMonth" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">list</span>
+        / <span class="ansible-option-elements">elements=string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The weekdays of the maintenance.</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-description"></div>
+      <p class="ansible-option-title"><strong>description</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-description" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The description of the maintenance.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-id"></div>
+      <p class="ansible-option-title"><strong>id</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-id" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">integer</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The id of the maintenance.</p>
+      <p>Only required if no <em>title</em> specified.</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-intervalDay"></div>
+      <p class="ansible-option-title"><strong>intervalDay</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-intervalDay" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">integer</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The interval day of the maintenance.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-monitors"></div>
+      <p class="ansible-option-title"><strong>monitors</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-monitors" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">list</span>
+        / <span class="ansible-option-elements">elements=string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The monitors of the maintenance.</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-status_pages"></div>
+      <p class="ansible-option-title"><strong>status_pages</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-status_pages" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">list</span>
+        / <span class="ansible-option-elements">elements=string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The status pages of the maintenance.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-strategy"></div>
+      <p class="ansible-option-title"><strong>strategy</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-strategy" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The strategy of the maintenance.</p>
+      <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
+      <ul class="simple">
+        <li><p><span class="ansible-option-choices-entry">manual</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">single</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">recurring-interval</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">recurring-weekday</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">recurring-day-of-month</span></p></li>
+      </ul>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-timeRange"></div>
+      <p class="ansible-option-title"><strong>timeRange</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-timeRange" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">list</span>
+        / <span class="ansible-option-elements">elements=string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The time range of the maintenance.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-title"></div>
+      <p class="ansible-option-title"><strong>title</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-title" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The title of the maintenance.</p>
+      <p>Only required if no <em>id</em> specified.</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-weekdays"></div>
+      <p class="ansible-option-title"><strong>weekdays</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-weekdays" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">list</span>
+        / <span class="ansible-option-elements">elements=integer</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The weekdays of the maintenance.</p>
+    </div></td>
+  </tr>
+  </tbody>
+  </table>
+
+
+
+.. Attributes
+
+
+.. Notes
+
+
+.. Seealso
+
+
+.. Examples
+
+Examples
+--------
+
+.. code-block:: yaml+jinja
+
+    
+    - name: Add a maintenance
+      lucasheld.uptime_kuma.maintenance:
+        api_url: http://127.0.0.1:3001
+        api_username: admin
+        api_password: secret123
+        title: maintenance 1
+        description: test
+        strategy: single
+        active: true
+        intervalDay: 1
+        dateRange:
+          - "2022-12-27 22:36:00"
+          - "2022-12-29 22:36:00"
+        timeRange:
+          - hours: 2
+            minutes: 0
+          - hours: 3
+            minutes: 0
+        monitors:
+          - name: monitor 1
+          - name: monitor 2
+        status_pages:
+          - name: status page 1
+          - name: status page 2
+        state: present
+
+    - name: Edit a maintenance
+      lucasheld.uptime_kuma.maintenance:
+        api_url: http://127.0.0.1:3001
+        api_username: admin
+        api_password: secret123
+        title: maintenance 1
+        description: test
+        strategy: recurring-interval
+        active: true
+        intervalDay: 1
+        dateRange:
+          - "2022-12-27 22:37:00"
+          - "2022-12-29 22:37:00"
+        timeRange:
+          - hours: 2
+            minutes: 0
+          - hours: 3
+            minutes: 0
+        monitors:
+          - id: 1
+        status_pages:
+          - id: 1
+        state: present
+
+    - name: Remove a maintenance
+      lucasheld.uptime_kuma.maintenance:
+        api_url: http://127.0.0.1:3001
+        api_username: admin
+        api_password: secret123
+        title: maintenance 1
+        state: absent
+
+    - name: Pause a maintenance
+      lucasheld.uptime_kuma.maintenance:
+        api_url: http://127.0.0.1:3001
+        api_username: admin
+        api_password: secret123
+        title: maintenance 1
+        state: paused
+
+    - name: Resume a maintenance
+      lucasheld.uptime_kuma.maintenance:
+        api_url: http://127.0.0.1:3001
+        api_username: admin
+        api_password: secret123
+        title: maintenance 1
+        state: resumed
+
+
+
+
+.. Facts
+
+
+.. Return values
+
+
+..  Status (Presently only deprecated)
+
+
+.. Authors
+
+Authors
+~~~~~~~
+
+- Lucas Held (@lucasheld)
+
+
+
+.. Extra links
+
+Collection links
+~~~~~~~~~~~~~~~~
+
+.. raw:: html
+
+  <p class="ansible-links">
+    <a href="https://github.com/lucasheld/ansible-uptime-kuma/issues" aria-role="button" target="_blank" rel="noopener external">Issue Tracker</a>
+    <a href="https://github.com/lucasheld/ansible-uptime-kuma" aria-role="button" target="_blank" rel="noopener external">Repository (Sources)</a>
+  </p>
+
+.. Parsing errors
+
