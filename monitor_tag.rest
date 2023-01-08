@@ -240,7 +240,6 @@ Parameters
       <a class="ansibleOptionLink" href="#parameter-value" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
-        / <span class="ansible-option-required">required</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">

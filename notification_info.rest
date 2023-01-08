@@ -761,7 +761,7 @@ Return Values
       <p class="ansible-option-title"><strong>gotifyPriority</strong></p>
       <a class="ansibleOptionLink" href="#return-notifications/gotifyPriority" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
+        <span class="ansible-option-type">integer</span>
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
@@ -867,6 +867,34 @@ Return Values
       <p>True if the notification is the default.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> false</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="return-notifications/kookBotToken"></div>
+      <p class="ansible-option-title"><strong>kookBotToken</strong></p>
+      <a class="ansibleOptionLink" href="#return-notifications/kookBotToken" title="Permalink to this return value"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
+      <p>Kook provider option.</p>
+      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is Kook</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="return-notifications/kookGuildID"></div>
+      <p class="ansible-option-title"><strong>kookGuildID</strong></p>
+      <a class="ansibleOptionLink" href="#return-notifications/kookGuildID" title="Permalink to this return value"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
+      <p>Kook provider option.</p>
+      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is Kook</p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -1086,7 +1114,7 @@ Return Values
       <p class="ansible-option-title"><strong>ntfyPriority</strong></p>
       <a class="ansibleOptionLink" href="#return-notifications/ntfyPriority" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
+        <span class="ansible-option-type">integer</span>
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
@@ -2178,7 +2206,7 @@ Return Values
       <p class="ansible-option-title"><strong>smtpPort</strong></p>
       <a class="ansibleOptionLink" href="#return-notifications/smtpPort" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
+        <span class="ansible-option-type">integer</span>
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
@@ -2406,8 +2434,8 @@ Return Values
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>teams provider option.</p>
-      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is teams</p>
+      <p>ZohoCliq provider option.</p>
+      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is ZohoCliq</p>
     </div></td>
   </tr>
   <tr class="row-odd">
