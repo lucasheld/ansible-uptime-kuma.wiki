@@ -104,6 +104,20 @@ Parameters
   <tbody>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-api_2fa"></div>
+      <p class="ansible-option-title"><strong>api_2fa</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-api_2fa" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The Uptime Kuma 2FA token.</p>
+      <p>Only required if authentication with 2FA is enabled.</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-api_password"></div>
       <p class="ansible-option-title"><strong>api_password</strong></p>
       <a class="ansibleOptionLink" href="#parameter-api_password" title="Permalink to this option"></a>
@@ -116,7 +130,7 @@ Parameters
       <p>Only required if no <em>api_token</em> specified and authentication is enabled.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-api_token"></div>
       <p class="ansible-option-title"><strong>api_token</strong></p>
@@ -130,7 +144,7 @@ Parameters
       <p>Only required if no <em>api_username</em> and <em>api_password</em> specified and authentication is enabled.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-api_url"></div>
       <p class="ansible-option-title"><strong>api_url</strong></p>
@@ -144,7 +158,7 @@ Parameters
       <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <span class="ansible-option-default">"http://127.0.0.1:3001"</span></p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-api_username"></div>
       <p class="ansible-option-title"><strong>api_username</strong></p>
@@ -185,6 +199,13 @@ Examples
         api_url: http://127.0.0.1:3001
         api_username: admin
         api_password: secret123
+
+    - name: login with 2fa
+      lucasheld.uptime_kuma.login:
+        api_url: http://127.0.0.1:3001
+        api_username: admin
+        api_password: secret123
+        api_2fa: 123456
 
 
 
