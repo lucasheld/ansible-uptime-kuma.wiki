@@ -42,7 +42,7 @@ lucasheld.uptime_kuma.status_page module -- Manages status pages.
 .. Collection note
 
 .. note::
-    This module is part of the `lucasheld.uptime_kuma collection <https://github.com/lucasheld/ansible-uptime-kuma>`_ (version 0.4.0).
+    This module is part of the `lucasheld.uptime_kuma collection <https://github.com/lucasheld/ansible-uptime-kuma>`_ (version 0.10.0).
 
     You might already have this collection installed if you are using the ``ansible`` package.
     It is not included in ``ansible-core``.
@@ -213,6 +213,19 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-googleAnalyticsId"></div>
+      <p class="ansible-option-title"><strong>googleAnalyticsId</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-googleAnalyticsId" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The Google Analytics ID of the status page.</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-icon"></div>
       <p class="ansible-option-title"><strong>icon</strong></p>
       <a class="ansibleOptionLink" href="#parameter-icon" title="Permalink to this option"></a>
@@ -224,7 +237,7 @@ Parameters
       <p>The icon of the status page.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-incident"></div>
       <p class="ansible-option-title"><strong>incident</strong></p>
@@ -237,7 +250,7 @@ Parameters
       <p>The incident of the status page.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-incident/content"></div>
       <p class="ansible-option-title"><strong>content</strong></p>
@@ -251,7 +264,7 @@ Parameters
       <p>The content of the status page.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-incident/style"></div>
       <p class="ansible-option-title"><strong>style</strong></p>
@@ -273,7 +286,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-incident/title"></div>
       <p class="ansible-option-title"><strong>title</strong></p>
@@ -288,7 +301,7 @@ Parameters
     </div></td>
   </tr>
 
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-publicGroupList"></div>
       <p class="ansible-option-title"><strong>publicGroupList</strong></p>
@@ -302,7 +315,7 @@ Parameters
       <p>The public group list of the status page.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-publicGroupList/monitorList"></div>
       <p class="ansible-option-title"><strong>monitorList</strong></p>
@@ -317,7 +330,7 @@ Parameters
       <p>The monitor list of the group.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-publicGroupList/monitorList/id"></div>
       <p class="ansible-option-title"><strong>id</strong></p>
@@ -331,7 +344,7 @@ Parameters
       <p>Only required if no <em>name</em> specified.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-publicGroupList/monitorList/name"></div>
       <p class="ansible-option-title"><strong>name</strong></p>
@@ -346,7 +359,7 @@ Parameters
     </div></td>
   </tr>
 
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-publicGroupList/name"></div>
       <p class="ansible-option-title"><strong>name</strong></p>
@@ -360,7 +373,7 @@ Parameters
       <p>The name of the group.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-publicGroupList/weight"></div>
       <p class="ansible-option-title"><strong>weight</strong></p>
@@ -374,7 +387,7 @@ Parameters
     </div></td>
   </tr>
 
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-published"></div>
       <p class="ansible-option-title"><strong>published</strong></p>
@@ -392,7 +405,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-showPoweredBy"></div>
       <p class="ansible-option-title"><strong>showPoweredBy</strong></p>
@@ -410,7 +423,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-showTags"></div>
       <p class="ansible-option-title"><strong>showTags</strong></p>
@@ -428,7 +441,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-slug"></div>
       <p class="ansible-option-title"><strong>slug</strong></p>
@@ -442,7 +455,7 @@ Parameters
       <p>The slug of the status page.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-state"></div>
       <p class="ansible-option-title"><strong>state</strong></p>
@@ -461,7 +474,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-theme"></div>
       <p class="ansible-option-title"><strong>theme</strong></p>
@@ -479,7 +492,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-title"></div>
       <p class="ansible-option-title"><strong>title</strong></p>

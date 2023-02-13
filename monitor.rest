@@ -42,7 +42,7 @@ lucasheld.uptime_kuma.monitor module -- Manages monitors.
 .. Collection note
 
 .. note::
-    This module is part of the `lucasheld.uptime_kuma collection <https://github.com/lucasheld/ansible-uptime-kuma>`_ (version 0.4.0).
+    This module is part of the `lucasheld.uptime_kuma collection <https://github.com/lucasheld/ansible-uptime-kuma>`_ (version 0.10.0).
 
     You might already have this collection installed if you are using the ``ansible`` package.
     It is not included in ``ansible-core``.
@@ -369,6 +369,19 @@ Parameters
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-game"></div>
+      <p class="ansible-option-title"><strong>game</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-game" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The game of the monitor.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-grpcBody"></div>
       <p class="ansible-option-title"><strong>grpcBody</strong></p>
       <a class="ansibleOptionLink" href="#parameter-grpcBody" title="Permalink to this option"></a>
@@ -380,7 +393,7 @@ Parameters
       <p>The grpc body of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-grpcEnableTls"></div>
       <p class="ansible-option-title"><strong>grpcEnableTls</strong></p>
@@ -398,7 +411,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-grpcMetadata"></div>
       <p class="ansible-option-title"><strong>grpcMetadata</strong></p>
@@ -411,7 +424,7 @@ Parameters
       <p>The grpc metadata of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-grpcMethod"></div>
       <p class="ansible-option-title"><strong>grpcMethod</strong></p>
@@ -424,7 +437,7 @@ Parameters
       <p>The grpc method of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-grpcProtobuf"></div>
       <p class="ansible-option-title"><strong>grpcProtobuf</strong></p>
@@ -437,7 +450,7 @@ Parameters
       <p>The grpc protobuf of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-grpcServiceName"></div>
       <p class="ansible-option-title"><strong>grpcServiceName</strong></p>
@@ -450,7 +463,7 @@ Parameters
       <p>The grpc service name of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-grpcUrl"></div>
       <p class="ansible-option-title"><strong>grpcUrl</strong></p>
@@ -463,7 +476,7 @@ Parameters
       <p>The grpc url of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-headers"></div>
       <p class="ansible-option-title"><strong>headers</strong></p>
@@ -476,7 +489,7 @@ Parameters
       <p>The http headers of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-hostname"></div>
       <p class="ansible-option-title"><strong>hostname</strong></p>
@@ -489,7 +502,7 @@ Parameters
       <p>The hostname of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-id"></div>
       <p class="ansible-option-title"><strong>id</strong></p>
@@ -503,7 +516,7 @@ Parameters
       <p>Only required if no <em>name</em> specified.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-ignoreTls"></div>
       <p class="ansible-option-title"><strong>ignoreTls</strong></p>
@@ -521,7 +534,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-interval"></div>
       <p class="ansible-option-title"><strong>interval</strong></p>
@@ -534,7 +547,7 @@ Parameters
       <p>The heartbeat interval of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-keyword"></div>
       <p class="ansible-option-title"><strong>keyword</strong></p>
@@ -547,7 +560,7 @@ Parameters
       <p>The keyword of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-maxredirects"></div>
       <p class="ansible-option-title"><strong>maxredirects</strong></p>
@@ -560,7 +573,7 @@ Parameters
       <p>The redirects of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-maxretries"></div>
       <p class="ansible-option-title"><strong>maxretries</strong></p>
@@ -573,7 +586,7 @@ Parameters
       <p>The max retries of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-method"></div>
       <p class="ansible-option-title"><strong>method</strong></p>
@@ -586,7 +599,7 @@ Parameters
       <p>The http method of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-mqttPassword"></div>
       <p class="ansible-option-title"><strong>mqttPassword</strong></p>
@@ -599,7 +612,7 @@ Parameters
       <p>The mqtt password of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-mqttSuccessMessage"></div>
       <p class="ansible-option-title"><strong>mqttSuccessMessage</strong></p>
@@ -612,7 +625,7 @@ Parameters
       <p>The mqtt success message of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-mqttTopic"></div>
       <p class="ansible-option-title"><strong>mqttTopic</strong></p>
@@ -625,7 +638,7 @@ Parameters
       <p>The mqtt topic of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-mqttUsername"></div>
       <p class="ansible-option-title"><strong>mqttUsername</strong></p>
@@ -638,7 +651,7 @@ Parameters
       <p>The mqtt username of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-name"></div>
       <p class="ansible-option-title"><strong>name</strong></p>
@@ -652,7 +665,7 @@ Parameters
       <p>Only required if no <em>id</em> specified.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-notification_names"></div>
       <p class="ansible-option-title"><strong>notification_names</strong></p>
@@ -667,7 +680,7 @@ Parameters
       <p>Only required if <em>notificationIDList</em> not specified.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-notificationIDList"></div>
       <p class="ansible-option-title"><strong>notificationIDList</strong></p>
@@ -680,6 +693,19 @@ Parameters
     <td><div class="ansible-option-cell">
       <p>The notification ids of the monitor.</p>
       <p>Only required if <em>notification_names</em> not specified.</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-packetSize"></div>
+      <p class="ansible-option-title"><strong>packetSize</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-packetSize" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">integer</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The packet size of the monitor.</p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -887,11 +913,14 @@ Parameters
         <li><p><span class="ansible-option-choices-entry">docker</span></p></li>
         <li><p><span class="ansible-option-choices-entry">push</span></p></li>
         <li><p><span class="ansible-option-choices-entry">steam</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">gamedig</span></p></li>
         <li><p><span class="ansible-option-choices-entry">mqtt</span></p></li>
         <li><p><span class="ansible-option-choices-entry">sqlserver</span></p></li>
         <li><p><span class="ansible-option-choices-entry">postgres</span></p></li>
         <li><p><span class="ansible-option-choices-entry">mysql</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">mongodb</span></p></li>
         <li><p><span class="ansible-option-choices-entry">radius</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">redis</span></p></li>
       </ul>
     </div></td>
   </tr>
