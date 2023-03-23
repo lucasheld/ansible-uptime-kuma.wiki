@@ -42,7 +42,7 @@ lucasheld.uptime_kuma.monitor module -- Manages monitors.
 .. Collection note
 
 .. note::
-    This module is part of the `lucasheld.uptime_kuma collection <https://github.com/lucasheld/ansible-uptime-kuma>`_ (version 0.10.0).
+    This module is part of the `lucasheld.uptime_kuma collection <https://github.com/lucasheld/ansible-uptime-kuma>`_ (version 0.12.0).
 
     You might already have this collection installed if you are using the ``ansible`` package.
     It is not included in ``ansible-core``.
@@ -201,6 +201,7 @@ Parameters
         <li><p><span class="ansible-option-choices-entry"></span></p></li>
         <li><p><span class="ansible-option-choices-entry">basic</span></p></li>
         <li><p><span class="ansible-option-choices-entry">ntlm</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">mtls</span></p></li>
       </ul>
     </div></td>
   </tr>
@@ -284,6 +285,19 @@ Parameters
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-description"></div>
+      <p class="ansible-option-title"><strong>description</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-description" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The description of the monitor.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-dns_resolve_server"></div>
       <p class="ansible-option-title"><strong>dns_resolve_server</strong></p>
       <a class="ansibleOptionLink" href="#parameter-dns_resolve_server" title="Permalink to this option"></a>
@@ -295,7 +309,7 @@ Parameters
       <p>The dns resolve server of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-dns_resolve_type"></div>
       <p class="ansible-option-title"><strong>dns_resolve_type</strong></p>
@@ -308,7 +322,7 @@ Parameters
       <p>The dns resolve type of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-docker_container"></div>
       <p class="ansible-option-title"><strong>docker_container</strong></p>
@@ -321,7 +335,7 @@ Parameters
       <p>The docker container of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-docker_host"></div>
       <p class="ansible-option-title"><strong>docker_host</strong></p>
@@ -335,7 +349,7 @@ Parameters
       <p>Only required if no <em>docker_host_name</em> specified.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-docker_host_name"></div>
       <p class="ansible-option-title"><strong>docker_host_name</strong></p>
@@ -349,7 +363,7 @@ Parameters
       <p>Only required if no <em>docker_host</em> specified.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-expiryNotification"></div>
       <p class="ansible-option-title"><strong>expiryNotification</strong></p>
@@ -367,7 +381,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-game"></div>
       <p class="ansible-option-title"><strong>game</strong></p>
@@ -380,7 +394,7 @@ Parameters
       <p>The game of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-grpcBody"></div>
       <p class="ansible-option-title"><strong>grpcBody</strong></p>
@@ -393,7 +407,7 @@ Parameters
       <p>The grpc body of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-grpcEnableTls"></div>
       <p class="ansible-option-title"><strong>grpcEnableTls</strong></p>
@@ -411,7 +425,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-grpcMetadata"></div>
       <p class="ansible-option-title"><strong>grpcMetadata</strong></p>
@@ -424,7 +438,7 @@ Parameters
       <p>The grpc metadata of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-grpcMethod"></div>
       <p class="ansible-option-title"><strong>grpcMethod</strong></p>
@@ -437,7 +451,7 @@ Parameters
       <p>The grpc method of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-grpcProtobuf"></div>
       <p class="ansible-option-title"><strong>grpcProtobuf</strong></p>
@@ -450,7 +464,7 @@ Parameters
       <p>The grpc protobuf of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-grpcServiceName"></div>
       <p class="ansible-option-title"><strong>grpcServiceName</strong></p>
@@ -463,7 +477,7 @@ Parameters
       <p>The grpc service name of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-grpcUrl"></div>
       <p class="ansible-option-title"><strong>grpcUrl</strong></p>
@@ -476,7 +490,7 @@ Parameters
       <p>The grpc url of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-headers"></div>
       <p class="ansible-option-title"><strong>headers</strong></p>
@@ -489,7 +503,7 @@ Parameters
       <p>The http headers of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-hostname"></div>
       <p class="ansible-option-title"><strong>hostname</strong></p>
@@ -500,6 +514,19 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The hostname of the monitor.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-httpBodyEncoding"></div>
+      <p class="ansible-option-title"><strong>httpBodyEncoding</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-httpBodyEncoding" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The body encoding of the monitor.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -893,6 +920,45 @@ Parameters
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-tlsCa"></div>
+      <p class="ansible-option-title"><strong>tlsCa</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-tlsCa" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The tls ca of the monitor.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-tlsCert"></div>
+      <p class="ansible-option-title"><strong>tlsCert</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-tlsCert" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The tls cert of the monitor.</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-tlsKey"></div>
+      <p class="ansible-option-title"><strong>tlsKey</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-tlsKey" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>The tls key of the monitor.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-type"></div>
       <p class="ansible-option-title"><strong>type</strong></p>
       <a class="ansibleOptionLink" href="#parameter-type" title="Permalink to this option"></a>
@@ -924,7 +990,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-upsideDown"></div>
       <p class="ansible-option-title"><strong>upsideDown</strong></p>
@@ -942,7 +1008,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-url"></div>
       <p class="ansible-option-title"><strong>url</strong></p>
