@@ -42,7 +42,7 @@ lucasheld.uptime_kuma.monitor module -- Manages monitors.
 .. Collection note
 
 .. note::
-    This module is part of the `lucasheld.uptime_kuma collection <https://github.com/lucasheld/ansible-uptime-kuma>`_ (version 0.12.0).
+    This module is part of the `lucasheld.uptime_kuma collection <https://github.com/lucasheld/ansible-uptime-kuma>`_ (version 0.14.0).
 
     You might already have this collection installed if you are using the ``ansible`` package.
     It is not included in ``ansible-core``.
@@ -118,6 +118,19 @@ Parameters
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-api_headers"></div>
+      <p class="ansible-option-title"><strong>api_headers</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-api_headers" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">dictionary</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>Headers that are passed to the socketio connection.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-api_password"></div>
       <p class="ansible-option-title"><strong>api_password</strong></p>
       <a class="ansibleOptionLink" href="#parameter-api_password" title="Permalink to this option"></a>
@@ -130,7 +143,7 @@ Parameters
       <p>Only required if no <em>api_token</em> specified and authentication is enabled.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-api_token"></div>
       <p class="ansible-option-title"><strong>api_token</strong></p>
@@ -144,7 +157,7 @@ Parameters
       <p>Only required if no <em>api_username</em> and <em>api_password</em> specified and authentication is enabled.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-api_url"></div>
       <p class="ansible-option-title"><strong>api_url</strong></p>
@@ -158,7 +171,7 @@ Parameters
       <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <span class="ansible-option-default">"http://127.0.0.1:3001"</span></p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-api_username"></div>
       <p class="ansible-option-title"><strong>api_username</strong></p>
@@ -170,6 +183,20 @@ Parameters
     <td><div class="ansible-option-cell">
       <p>The Uptime Kuma username.</p>
       <p>Only required if no <em>api_token</em> specified and authentication is enabled.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-api_wait_timeout"></div>
+      <p class="ansible-option-title"><strong>api_wait_timeout</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-api_wait_timeout" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">float</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>How many seconds the client should wait for the connection (default: 1).</p>
+      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <span class="ansible-option-default">1</span></p>
     </div></td>
   </tr>
   <tr class="row-odd">
