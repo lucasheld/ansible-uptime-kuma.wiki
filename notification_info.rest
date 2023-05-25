@@ -1,3 +1,4 @@
+
 .. Document meta
 
 
@@ -17,8 +18,7 @@
 .. role:: ansible-option-versionadded
 .. role:: ansible-option-aliases
 .. role:: ansible-option-choices
-.. role:: ansible-option-choices-entry
-.. role:: ansible-option-default
+.. role:: ansible-option-choices-default-mark
 .. role:: ansible-option-default-bold
 .. role:: ansible-option-configuration
 .. role:: ansible-option-returned-bold
@@ -42,13 +42,11 @@ lucasheld.uptime_kuma.notification_info module -- Retrieves facts about notifica
 .. Collection note
 
 .. note::
-    This module is part of the `lucasheld.uptime_kuma collection <https://github.com/lucasheld/ansible-uptime-kuma>`_ (version 0.14.0).
+    This module is part of the `lucasheld.uptime_kuma collection <https://github.com/lucasheld/ansible-uptime-kuma>`_ (version 1.0.0).
 
-    You might already have this collection installed if you are using the ``ansible`` package.
-    It is not included in ``ansible-core``.
-    To check whether it is installed, run :code:`ansible-galaxy collection list`.
-
-    To install it, use: :code:`ansible-galaxy collection install git+https://github.com/lucasheld/ansible-uptime-kuma.git`.
+    To install it, use: :code:`ansible-galaxy collection install lucasheld.uptime\_kuma`.
+    You need further requirements to be able to use this module,
+    see :ref:`Requirements <ansible_collections.lucasheld.uptime_kuma.notification_info_module_requirements>` for details.
 
     To use it in a playbook, specify: :code:`lucasheld.uptime_kuma.notification_info`.
 
@@ -75,6 +73,8 @@ Synopsis
 
 .. Requirements
 
+.. _ansible_collections.lucasheld.uptime_kuma.notification_info_module_requirements:
+
 Requirements
 ------------
 The below requirements are needed on the host that executes this module.
@@ -90,7 +90,6 @@ The below requirements are needed on the host that executes this module.
 
 Parameters
 ----------
-
 
 .. raw:: html
 
@@ -131,6 +130,40 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-api_ssl_verify"></div>
+      <p class="ansible-option-title"><strong>api_ssl_verify</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-api_ssl_verify" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">boolean</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>true to verify SSL certificates, or false to skip SSL certificate verification,</p>
+      <p>allowing connections to servers with self signed certificates.</p>
+      <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
+      <ul class="simple">
+        <li><p><code class="ansible-value literal notranslate ansible-option-choices-entry">false</code></p></li>
+        <li><p><code class="ansible-value literal notranslate ansible-option-default-bold">true</code> <span class="ansible-option-choices-default-mark">← (default)</span></p></li>
+      </ul>
+
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-api_timeout"></div>
+      <p class="ansible-option-title"><strong>api_timeout</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-api_timeout" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">float</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>How many seconds the client should wait for the connection, an expected event or a server response.</p>
+      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <code class="ansible-value literal notranslate ansible-option-default">10.0</code></p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-api_token"></div>
       <p class="ansible-option-title"><strong>api_token</strong></p>
       <a class="ansibleOptionLink" href="#parameter-api_token" title="Permalink to this option"></a>
@@ -154,7 +187,7 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The Uptime Kuma URL.</p>
-      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <span class="ansible-option-default">"http://127.0.0.1:3001"</span></p>
+      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <code class="ansible-value literal notranslate ansible-option-default">&#34;http://127.0.0.1:3001&#34;</code></p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -173,16 +206,18 @@ Parameters
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-api_wait_timeout"></div>
-      <p class="ansible-option-title"><strong>api_wait_timeout</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-api_wait_timeout" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-api_wait_events"></div>
+      <p class="ansible-option-title"><strong>api_wait_events</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-api_wait_events" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">float</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>How many seconds the client should wait for the connection (default: 1).</p>
-      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <span class="ansible-option-default">1</span></p>
+      <p>How many seconds the client should wait for the next event of the same type.</p>
+      <p>There is no way to determine when the last message of a certain type has arrived. Therefore, a timeout is required.</p>
+      <p>If no further message has arrived within this time, it is assumed that it was the last message.</p>
+      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <code class="ansible-value literal notranslate ansible-option-default">0.2</code></p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -317,7 +352,7 @@ Return Values
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> true</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> <code class="ansible-value literal notranslate ansible-option-sample">true</code></p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -718,7 +753,7 @@ Return Values
       <p class="ansible-option-title"><strong>gorushRetry</strong></p>
       <a class="ansibleOptionLink" href="#return-notifications/gorushRetry" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
+        <span class="ansible-option-type">integer</span>
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
@@ -864,7 +899,7 @@ Return Values
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p>The id of the notification.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 1</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> <code class="ansible-value literal notranslate ansible-option-sample">1</code></p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -893,7 +928,7 @@ Return Values
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p>True if the notification is the default.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> false</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> <code class="ansible-value literal notranslate ansible-option-sample">false</code></p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -1132,10 +1167,24 @@ Return Values
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p>The id of the notification.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "My Telegram Alert (1)"</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> <code class="ansible-value literal notranslate ansible-option-sample">&#34;My Telegram Alert (1)&#34;</code></p>
     </div></td>
   </tr>
   <tr class="row-even">
+    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="return-notifications/notificationService"></div>
+      <p class="ansible-option-title"><strong>notificationService</strong></p>
+      <a class="ansibleOptionLink" href="#return-notifications/notificationService" title="Permalink to this return value"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
+      <p>HomeAssistant provider option.</p>
+      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is HomeAssistant</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/ntfyIcon"></div>
       <p class="ansible-option-title"><strong>ntfyIcon</strong></p>
@@ -1149,7 +1198,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is ntfy</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/ntfypassword"></div>
       <p class="ansible-option-title"><strong>ntfypassword</strong></p>
@@ -1163,7 +1212,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is ntfy</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/ntfyPriority"></div>
       <p class="ansible-option-title"><strong>ntfyPriority</strong></p>
@@ -1177,7 +1226,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is ntfy</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/ntfyserverurl"></div>
       <p class="ansible-option-title"><strong>ntfyserverurl</strong></p>
@@ -1191,7 +1240,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is ntfy</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/ntfytopic"></div>
       <p class="ansible-option-title"><strong>ntfytopic</strong></p>
@@ -1205,7 +1254,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is ntfy</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/ntfyusername"></div>
       <p class="ansible-option-title"><strong>ntfyusername</strong></p>
@@ -1219,7 +1268,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is ntfy</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/numbers"></div>
       <p class="ansible-option-title"><strong>numbers</strong></p>
@@ -1233,81 +1282,11 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is SMSManager</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/octopushAPIKey"></div>
       <p class="ansible-option-title"><strong>octopushAPIKey</strong></p>
       <a class="ansibleOptionLink" href="#return-notifications/octopushAPIKey" title="Permalink to this return value"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>octopush provider option.</p>
-      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is octopush</p>
-    </div></td>
-  </tr>
-  <tr class="row-even">
-    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-notifications/octopushDMAPIKey"></div>
-      <p class="ansible-option-title"><strong>octopushDMAPIKey</strong></p>
-      <a class="ansibleOptionLink" href="#return-notifications/octopushDMAPIKey" title="Permalink to this return value"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>octopush provider option.</p>
-      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is octopush</p>
-    </div></td>
-  </tr>
-  <tr class="row-odd">
-    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-notifications/octopushDMLogin"></div>
-      <p class="ansible-option-title"><strong>octopushDMLogin</strong></p>
-      <a class="ansibleOptionLink" href="#return-notifications/octopushDMLogin" title="Permalink to this return value"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>octopush provider option.</p>
-      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is octopush</p>
-    </div></td>
-  </tr>
-  <tr class="row-even">
-    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-notifications/octopushDMPhoneNumber"></div>
-      <p class="ansible-option-title"><strong>octopushDMPhoneNumber</strong></p>
-      <a class="ansibleOptionLink" href="#return-notifications/octopushDMPhoneNumber" title="Permalink to this return value"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>octopush provider option.</p>
-      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is octopush</p>
-    </div></td>
-  </tr>
-  <tr class="row-odd">
-    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-notifications/octopushDMSenderName"></div>
-      <p class="ansible-option-title"><strong>octopushDMSenderName</strong></p>
-      <a class="ansibleOptionLink" href="#return-notifications/octopushDMSenderName" title="Permalink to this return value"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>octopush provider option.</p>
-      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is octopush</p>
-    </div></td>
-  </tr>
-  <tr class="row-even">
-    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-notifications/octopushDMSMSType"></div>
-      <p class="ansible-option-title"><strong>octopushDMSMSType</strong></p>
-      <a class="ansibleOptionLink" href="#return-notifications/octopushDMSMSType" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">string</span>
       </p>
@@ -1795,20 +1774,6 @@ Return Values
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-notifications/rocketbutton"></div>
-      <p class="ansible-option-title"><strong>rocketbutton</strong></p>
-      <a class="ansibleOptionLink" href="#return-notifications/rocketbutton" title="Permalink to this return value"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>rocket.chat provider option.</p>
-      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is rocket.chat</p>
-    </div></td>
-  </tr>
-  <tr class="row-even">
-    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/rocketchannel"></div>
       <p class="ansible-option-title"><strong>rocketchannel</strong></p>
       <a class="ansibleOptionLink" href="#return-notifications/rocketchannel" title="Permalink to this return value"></a>
@@ -1821,7 +1786,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is rocket.chat</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/rocketiconemo"></div>
       <p class="ansible-option-title"><strong>rocketiconemo</strong></p>
@@ -1835,7 +1800,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is rocket.chat</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/rocketusername"></div>
       <p class="ansible-option-title"><strong>rocketusername</strong></p>
@@ -1849,7 +1814,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is rocket.chat</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/rocketwebhookURL"></div>
       <p class="ansible-option-title"><strong>rocketwebhookURL</strong></p>
@@ -1863,7 +1828,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is rocket.chat</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/secretAccessKey"></div>
       <p class="ansible-option-title"><strong>secretAccessKey</strong></p>
@@ -1877,7 +1842,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is AliyunSMS</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/secretKey"></div>
       <p class="ansible-option-title"><strong>secretKey</strong></p>
@@ -1891,7 +1856,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is DingDing</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/serverChanSendKey"></div>
       <p class="ansible-option-title"><strong>serverChanSendKey</strong></p>
@@ -1905,7 +1870,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is ServerChan</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/serwersmsPassword"></div>
       <p class="ansible-option-title"><strong>serwersmsPassword</strong></p>
@@ -1919,7 +1884,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is serwersms</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/serwersmsPhoneNumber"></div>
       <p class="ansible-option-title"><strong>serwersmsPhoneNumber</strong></p>
@@ -1933,7 +1898,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is serwersms</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/serwersmsSenderName"></div>
       <p class="ansible-option-title"><strong>serwersmsSenderName</strong></p>
@@ -1947,7 +1912,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is serwersms</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/serwersmsUsername"></div>
       <p class="ansible-option-title"><strong>serwersmsUsername</strong></p>
@@ -1961,7 +1926,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is serwersms</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/signalNumber"></div>
       <p class="ansible-option-title"><strong>signalNumber</strong></p>
@@ -1975,7 +1940,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is signal</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/signalRecipients"></div>
       <p class="ansible-option-title"><strong>signalRecipients</strong></p>
@@ -1989,7 +1954,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is signal</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/signalURL"></div>
       <p class="ansible-option-title"><strong>signalURL</strong></p>
@@ -2003,7 +1968,7 @@ Return Values
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is signal</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-notifications/signName"></div>
       <p class="ansible-option-title"><strong>signName</strong></p>
@@ -2015,20 +1980,6 @@ Return Values
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p>AliyunSMS provider option.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is AliyunSMS</p>
-    </div></td>
-  </tr>
-  <tr class="row-odd">
-    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="return-notifications/slackbutton"></div>
-      <p class="ansible-option-title"><strong>slackbutton</strong></p>
-      <a class="ansibleOptionLink" href="#return-notifications/slackbutton" title="Permalink to this return value"></a>
-      <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
-      </p>
-    </div></td>
-    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
-      <p>slack provider option.</p>
-      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> if type is slack</p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -2331,7 +2282,7 @@ Return Values
       <p class="ansible-option-title"><strong>smtpIgnoreTLSError</strong></p>
       <a class="ansibleOptionLink" href="#return-notifications/smtpIgnoreTLSError" title="Permalink to this return value"></a>
       <p class="ansible-option-type-line">
-        <span class="ansible-option-type">string</span>
+        <span class="ansible-option-type">boolean</span>
       </p>
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
@@ -2644,7 +2595,7 @@ Return Values
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "telegram"</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> <code class="ansible-value literal notranslate ansible-option-sample">&#34;telegram&#34;</code></p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -2658,7 +2609,7 @@ Return Values
     </div></td>
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 1</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> <code class="ansible-value literal notranslate ansible-option-sample">1</code></p>
     </div></td>
   </tr>
   <tr class="row-odd">

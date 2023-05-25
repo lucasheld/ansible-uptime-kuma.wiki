@@ -1,3 +1,4 @@
+
 .. Document meta
 
 
@@ -17,8 +18,7 @@
 .. role:: ansible-option-versionadded
 .. role:: ansible-option-aliases
 .. role:: ansible-option-choices
-.. role:: ansible-option-choices-entry
-.. role:: ansible-option-default
+.. role:: ansible-option-choices-default-mark
 .. role:: ansible-option-default-bold
 .. role:: ansible-option-configuration
 .. role:: ansible-option-returned-bold
@@ -42,13 +42,11 @@ lucasheld.uptime_kuma.api_key_info module -- Retrieves facts about api keys.
 .. Collection note
 
 .. note::
-    This module is part of the `lucasheld.uptime_kuma collection <https://github.com/lucasheld/ansible-uptime-kuma>`_ (version 0.14.0).
+    This module is part of the `lucasheld.uptime_kuma collection <https://github.com/lucasheld/ansible-uptime-kuma>`_ (version 1.0.0).
 
-    You might already have this collection installed if you are using the ``ansible`` package.
-    It is not included in ``ansible-core``.
-    To check whether it is installed, run :code:`ansible-galaxy collection list`.
-
-    To install it, use: :code:`ansible-galaxy collection install git+https://github.com/lucasheld/ansible-uptime-kuma.git`.
+    To install it, use: :code:`ansible-galaxy collection install lucasheld.uptime\_kuma`.
+    You need further requirements to be able to use this module,
+    see :ref:`Requirements <ansible_collections.lucasheld.uptime_kuma.api_key_info_module_requirements>` for details.
 
     To use it in a playbook, specify: :code:`lucasheld.uptime_kuma.api_key_info`.
 
@@ -75,6 +73,8 @@ Synopsis
 
 .. Requirements
 
+.. _ansible_collections.lucasheld.uptime_kuma.api_key_info_module_requirements:
+
 Requirements
 ------------
 The below requirements are needed on the host that executes this module.
@@ -90,7 +90,6 @@ The below requirements are needed on the host that executes this module.
 
 Parameters
 ----------
-
 
 .. raw:: html
 
@@ -131,6 +130,40 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-api_ssl_verify"></div>
+      <p class="ansible-option-title"><strong>api_ssl_verify</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-api_ssl_verify" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">boolean</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>true to verify SSL certificates, or false to skip SSL certificate verification,</p>
+      <p>allowing connections to servers with self signed certificates.</p>
+      <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
+      <ul class="simple">
+        <li><p><code class="ansible-value literal notranslate ansible-option-choices-entry">false</code></p></li>
+        <li><p><code class="ansible-value literal notranslate ansible-option-default-bold">true</code> <span class="ansible-option-choices-default-mark">← (default)</span></p></li>
+      </ul>
+
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-api_timeout"></div>
+      <p class="ansible-option-title"><strong>api_timeout</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-api_timeout" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">float</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>How many seconds the client should wait for the connection, an expected event or a server response.</p>
+      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <code class="ansible-value literal notranslate ansible-option-default">10.0</code></p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-api_token"></div>
       <p class="ansible-option-title"><strong>api_token</strong></p>
       <a class="ansibleOptionLink" href="#parameter-api_token" title="Permalink to this option"></a>
@@ -154,7 +187,7 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The Uptime Kuma URL.</p>
-      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <span class="ansible-option-default">"http://127.0.0.1:3001"</span></p>
+      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <code class="ansible-value literal notranslate ansible-option-default">&#34;http://127.0.0.1:3001&#34;</code></p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -173,16 +206,18 @@ Parameters
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
-      <div class="ansibleOptionAnchor" id="parameter-api_wait_timeout"></div>
-      <p class="ansible-option-title"><strong>api_wait_timeout</strong></p>
-      <a class="ansibleOptionLink" href="#parameter-api_wait_timeout" title="Permalink to this option"></a>
+      <div class="ansibleOptionAnchor" id="parameter-api_wait_events"></div>
+      <p class="ansible-option-title"><strong>api_wait_events</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-api_wait_events" title="Permalink to this option"></a>
       <p class="ansible-option-type-line">
         <span class="ansible-option-type">float</span>
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>How many seconds the client should wait for the connection (default: 1).</p>
-      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <span class="ansible-option-default">1</span></p>
+      <p>How many seconds the client should wait for the next event of the same type.</p>
+      <p>There is no way to determine when the last message of a certain type has arrived. Therefore, a timeout is required.</p>
+      <p>If no further message has arrived within this time, it is assumed that it was the last message.</p>
+      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <code class="ansible-value literal notranslate ansible-option-default">0.2</code></p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -290,7 +325,7 @@ Return Values
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p>True if the api key is active.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> false</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> <code class="ansible-value literal notranslate ansible-option-sample">false</code></p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -305,7 +340,7 @@ Return Values
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p>The creation date of the api key.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "2023-03-20 11:15:05"</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> <code class="ansible-value literal notranslate ansible-option-sample">&#34;2023-03-20 11:15:05&#34;</code></p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -320,7 +355,7 @@ Return Values
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p>The expiration date of the api key.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "2023-03-30 12:20:00"</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> <code class="ansible-value literal notranslate ansible-option-sample">&#34;2023-03-30 12:20:00&#34;</code></p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -335,7 +370,7 @@ Return Values
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p>The id of the api key.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 1</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> <code class="ansible-value literal notranslate ansible-option-sample">1</code></p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -350,7 +385,7 @@ Return Values
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p>The name of the api key.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "api key 1"</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> <code class="ansible-value literal notranslate ansible-option-sample">&#34;api key 1&#34;</code></p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -365,7 +400,7 @@ Return Values
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p>The status of the api key.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "inactive"</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> <code class="ansible-value literal notranslate ansible-option-sample">&#34;inactive&#34;</code></p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -380,7 +415,7 @@ Return Values
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p>The user id of the api key.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> 1</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> <code class="ansible-value literal notranslate ansible-option-sample">1</code></p>
     </div></td>
   </tr>
 
