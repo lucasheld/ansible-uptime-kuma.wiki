@@ -1,4 +1,3 @@
-
 .. Document meta
 
 
@@ -18,7 +17,8 @@
 .. role:: ansible-option-versionadded
 .. role:: ansible-option-aliases
 .. role:: ansible-option-choices
-.. role:: ansible-option-choices-default-mark
+.. role:: ansible-option-choices-entry
+.. role:: ansible-option-default
 .. role:: ansible-option-default-bold
 .. role:: ansible-option-configuration
 .. role:: ansible-option-returned-bold
@@ -42,11 +42,13 @@ lucasheld.uptime_kuma.docker_host module -- Manages docker hosts.
 .. Collection note
 
 .. note::
-    This module is part of the `lucasheld.uptime_kuma collection <https://github.com/lucasheld/ansible-uptime-kuma>`_ (version 1.0.0).
+    This module is part of the `lucasheld.uptime_kuma collection <https://galaxy.ansible.com/lucasheld/uptime_kuma>`_ (version 1.1.0).
 
-    To install it, use: :code:`ansible-galaxy collection install lucasheld.uptime\_kuma`.
-    You need further requirements to be able to use this module,
-    see :ref:`Requirements <ansible_collections.lucasheld.uptime_kuma.docker_host_module_requirements>` for details.
+    You might already have this collection installed if you are using the ``ansible`` package.
+    It is not included in ``ansible-core``.
+    To check whether it is installed, run :code:`ansible-galaxy collection list`.
+
+    To install it, use: :code:`ansible-galaxy collection install lucasheld.uptime_kuma`.
 
     To use it in a playbook, specify: :code:`lucasheld.uptime_kuma.docker_host`.
 
@@ -73,8 +75,6 @@ Synopsis
 
 .. Requirements
 
-.. _ansible_collections.lucasheld.uptime_kuma.docker_host_module_requirements:
-
 Requirements
 ------------
 The below requirements are needed on the host that executes this module.
@@ -90,6 +90,7 @@ The below requirements are needed on the host that executes this module.
 
 Parameters
 ----------
+
 
 .. raw:: html
 
@@ -142,10 +143,9 @@ Parameters
       <p>allowing connections to servers with self signed certificates.</p>
       <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
       <ul class="simple">
-        <li><p><code class="ansible-value literal notranslate ansible-option-choices-entry">false</code></p></li>
-        <li><p><code class="ansible-value literal notranslate ansible-option-default-bold">true</code> <span class="ansible-option-choices-default-mark">← (default)</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">no</span></p></li>
+        <li><p><span class="ansible-option-default-bold">yes</span> <span class="ansible-option-default">← (default)</span></p></li>
       </ul>
-
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -159,7 +159,7 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>How many seconds the client should wait for the connection, an expected event or a server response.</p>
-      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <code class="ansible-value literal notranslate ansible-option-default">10.0</code></p>
+      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <span class="ansible-option-default">10</span></p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -187,7 +187,7 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The Uptime Kuma URL.</p>
-      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <code class="ansible-value literal notranslate ansible-option-default">&#34;http://127.0.0.1:3001&#34;</code></p>
+      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <span class="ansible-option-default">"http://127.0.0.1:3001"</span></p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -217,7 +217,7 @@ Parameters
       <p>How many seconds the client should wait for the next event of the same type.</p>
       <p>There is no way to determine when the last message of a certain type has arrived. Therefore, a timeout is required.</p>
       <p>If no further message has arrived within this time, it is assumed that it was the last message.</p>
-      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <code class="ansible-value literal notranslate ansible-option-default">0.2</code></p>
+      <p class="ansible-option-line"><span class="ansible-option-default-bold">Default:</span> <span class="ansible-option-default">0.2</span></p>
     </div></td>
   </tr>
   <tr class="row-even">
@@ -246,10 +246,9 @@ Parameters
       <p>The docker type of the docker host.</p>
       <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
       <ul class="simple">
-        <li><p><code class="ansible-value literal notranslate ansible-option-choices-entry">&#34;socket&#34;</code></p></li>
-        <li><p><code class="ansible-value literal notranslate ansible-option-choices-entry">&#34;tcp&#34;</code></p></li>
+        <li><p><span class="ansible-option-choices-entry">socket</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">tcp</span></p></li>
       </ul>
-
     </div></td>
   </tr>
   <tr class="row-even">
@@ -294,10 +293,9 @@ Parameters
       <p>Set to <code class='docutils literal notranslate'>absent</code> to delete a docker host.</p>
       <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
       <ul class="simple">
-        <li><p><code class="ansible-value literal notranslate ansible-option-default-bold">&#34;present&#34;</code> <span class="ansible-option-choices-default-mark">← (default)</span></p></li>
-        <li><p><code class="ansible-value literal notranslate ansible-option-choices-entry">&#34;absent&#34;</code></p></li>
+        <li><p><span class="ansible-option-default-bold">present</span> <span class="ansible-option-default">← (default)</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">absent</span></p></li>
       </ul>
-
     </div></td>
   </tr>
   </tbody>
