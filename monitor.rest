@@ -1078,6 +1078,7 @@ Parameters
         <li><p><span class="ansible-option-choices-entry">mongodb</span></p></li>
         <li><p><span class="ansible-option-choices-entry">radius</span></p></li>
         <li><p><span class="ansible-option-choices-entry">redis</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">group</span></p></li>
       </ul>
     </div></td>
   </tr>

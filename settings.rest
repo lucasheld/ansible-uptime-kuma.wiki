@@ -302,7 +302,7 @@ Parameters
       </p>
     </div></td>
     <td><div class="ansible-option-cell">
-      <p>The entry page.</p>
+      <p>The entry page. The value requires the prefix `statusPage-`. For example, if the slug is `1uhosting`, then the entryPage is `statusPage-1uhosting`.</p>
     </div></td>
   </tr>
   <tr class="row-odd">
