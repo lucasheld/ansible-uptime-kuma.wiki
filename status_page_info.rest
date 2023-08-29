@@ -42,7 +42,7 @@ lucasheld.uptime_kuma.status_page_info module -- Retrieves facts about status pa
 .. Collection note
 
 .. note::
-    This module is part of the `lucasheld.uptime_kuma collection <https://galaxy.ansible.com/lucasheld/uptime_kuma>`_ (version 1.1.0).
+    This module is part of the `lucasheld.uptime_kuma collection <https://galaxy.ansible.com/lucasheld/uptime_kuma>`_ (version 1.2.0).
 
     You might already have this collection installed if you are using the ``ansible`` package.
     It is not included in ``ansible-core``.
@@ -448,7 +448,7 @@ Return Values
     <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
       <p>The public group list of the status page.</p>
       <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
-      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> [{"id": 5, "monitorList": [{"id": 18, "name": "sample monitor"}], "name": "Services", "weight": 1}]</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> [{"id": 5, "monitorList": [{"id": 18, "name": "sample monitor", "type": "http"}], "name": "Services", "weight": 1}]</p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -468,6 +468,21 @@ Return Values
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="return-status_pages/showCertificateExpiry"></div>
+      <p class="ansible-option-title"><strong>showCertificateExpiry</strong></p>
+      <a class="ansibleOptionLink" href="#return-status_pages/showCertificateExpiry" title="Permalink to this return value"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">boolean</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-indent-desc"></div><div class="ansible-option-cell">
+      <p>Show Certificate Expiry.</p>
+      <p class="ansible-option-line"><span class="ansible-option-returned-bold">Returned:</span> always</p>
+      <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> false</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-status_pages/showPoweredBy"></div>
       <p class="ansible-option-title"><strong>showPoweredBy</strong></p>
       <a class="ansibleOptionLink" href="#return-status_pages/showPoweredBy" title="Permalink to this return value"></a>
@@ -481,7 +496,7 @@ Return Values
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> false</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-status_pages/showTags"></div>
       <p class="ansible-option-title"><strong>showTags</strong></p>
@@ -496,7 +511,7 @@ Return Values
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> false</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-status_pages/slug"></div>
       <p class="ansible-option-title"><strong>slug</strong></p>
@@ -511,7 +526,7 @@ Return Values
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "slug1"</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-status_pages/theme"></div>
       <p class="ansible-option-title"><strong>theme</strong></p>
@@ -526,7 +541,7 @@ Return Values
       <p class="ansible-option-line ansible-option-sample"><span class="ansible-option-sample-bold">Sample:</span> "auto"</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="return-status_pages/title"></div>
       <p class="ansible-option-title"><strong>title</strong></p>

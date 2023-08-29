@@ -42,7 +42,7 @@ lucasheld.uptime_kuma.settings module -- Manages settings.
 .. Collection note
 
 .. note::
-    This module is part of the `lucasheld.uptime_kuma collection <https://galaxy.ansible.com/lucasheld/uptime_kuma>`_ (version 1.1.0).
+    This module is part of the `lucasheld.uptime_kuma collection <https://galaxy.ansible.com/lucasheld/uptime_kuma>`_ (version 1.2.0).
 
     You might already have this collection installed if you are using the ``ansible`` package.
     It is not included in ``ansible-core``.
@@ -258,6 +258,19 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-chromeExecutable"></div>
+      <p class="ansible-option-title"><strong>chromeExecutable</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-chromeExecutable" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>Chrome/Chromium Executable</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-disableAuth"></div>
       <p class="ansible-option-title"><strong>disableAuth</strong></p>
       <a class="ansibleOptionLink" href="#parameter-disableAuth" title="Permalink to this option"></a>
@@ -274,7 +287,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-dnsCache"></div>
       <p class="ansible-option-title"><strong>dnsCache</strong></p>
@@ -292,7 +305,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-entryPage"></div>
       <p class="ansible-option-title"><strong>entryPage</strong></p>
@@ -305,7 +318,7 @@ Parameters
       <p>The entry page. The value requires the prefix &quot;statusPage-&quot;. For example, if the slug is &quot;1uhosting&quot;, then the entryPage is &quot;statusPage-1uhosting&quot;.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-keepDataPeriodDays"></div>
       <p class="ansible-option-title"><strong>keepDataPeriodDays</strong></p>
@@ -316,6 +329,24 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>Keep monitor history data for this number of days.</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-nscd"></div>
+      <p class="ansible-option-title"><strong>nscd</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-nscd" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">boolean</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>Enable NSCD (Name Service Cache Daemon) for caching all DNS requests</p>
+      <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
+      <ul class="simple">
+        <li><p><span class="ansible-option-choices-entry">no</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">yes</span></p></li>
+      </ul>
     </div></td>
   </tr>
   <tr class="row-even">

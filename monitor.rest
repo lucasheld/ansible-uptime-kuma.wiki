@@ -42,7 +42,7 @@ lucasheld.uptime_kuma.monitor module -- Manages monitors.
 .. Collection note
 
 .. note::
-    This module is part of the `lucasheld.uptime_kuma collection <https://galaxy.ansible.com/lucasheld/uptime_kuma>`_ (version 1.1.0).
+    This module is part of the `lucasheld.uptime_kuma collection <https://galaxy.ansible.com/lucasheld/uptime_kuma>`_ (version 1.2.0).
 
     You might already have this collection installed if you are using the ``ansible`` package.
     It is not included in ``ansible-core``.
@@ -264,6 +264,7 @@ Parameters
         <li><p><span class="ansible-option-choices-entry">basic</span></p></li>
         <li><p><span class="ansible-option-choices-entry">ntlm</span></p></li>
         <li><p><span class="ansible-option-choices-entry">mtls</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">oauth2-cc</span></p></li>
       </ul>
     </div></td>
   </tr>
@@ -427,6 +428,19 @@ Parameters
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-expectedValue"></div>
+      <p class="ansible-option-title"><strong>expectedValue</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-expectedValue" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>Expected Value</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-expiryNotification"></div>
       <p class="ansible-option-title"><strong>expiryNotification</strong></p>
       <a class="ansibleOptionLink" href="#parameter-expiryNotification" title="Permalink to this option"></a>
@@ -443,7 +457,7 @@ Parameters
       </ul>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-game"></div>
       <p class="ansible-option-title"><strong>game</strong></p>
@@ -454,6 +468,24 @@ Parameters
     </div></td>
     <td><div class="ansible-option-cell">
       <p>The game of the monitor.</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-gamedigGivenPortOnly"></div>
+      <p class="ansible-option-title"><strong>gamedigGivenPortOnly</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-gamedigGivenPortOnly" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">boolean</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>Guess Gamedig Port. The port used by Valve Server Query Protocol may be different from the client port. Try this if the monitor cannot connect to your server.</p>
+      <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
+      <ul class="simple">
+        <li><p><span class="ansible-option-choices-entry">no</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">yes</span></p></li>
+      </ul>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -638,6 +670,125 @@ Parameters
   </tr>
   <tr class="row-even">
     <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-invertKeyword"></div>
+      <p class="ansible-option-title"><strong>invertKeyword</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-invertKeyword" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">boolean</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>Invert Keyword. Look for the keyword to be absent rather than present.</p>
+      <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
+      <ul class="simple">
+        <li><p><span class="ansible-option-choices-entry">no</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">yes</span></p></li>
+      </ul>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-jsonPath"></div>
+      <p class="ansible-option-title"><strong>jsonPath</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-jsonPath" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>Json Query</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-kafkaProducerAllowAutoTopicCreation"></div>
+      <p class="ansible-option-title"><strong>kafkaProducerAllowAutoTopicCreation</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-kafkaProducerAllowAutoTopicCreation" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">boolean</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>Enable Kafka Producer Auto Topic Creation</p>
+      <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
+      <ul class="simple">
+        <li><p><span class="ansible-option-choices-entry">no</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">yes</span></p></li>
+      </ul>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-kafkaProducerBrokers"></div>
+      <p class="ansible-option-title"><strong>kafkaProducerBrokers</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-kafkaProducerBrokers" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>Kafka Broker list</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-kafkaProducerMessage"></div>
+      <p class="ansible-option-title"><strong>kafkaProducerMessage</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-kafkaProducerMessage" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>Kafka Producer Message</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-kafkaProducerSaslOptions"></div>
+      <p class="ansible-option-title"><strong>kafkaProducerSaslOptions</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-kafkaProducerSaslOptions" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">dictionary</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>Kafka SASL Options</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-kafkaProducerSsl"></div>
+      <p class="ansible-option-title"><strong>kafkaProducerSsl</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-kafkaProducerSsl" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">boolean</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>Enable Kafka SSL</p>
+      <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
+      <ul class="simple">
+        <li><p><span class="ansible-option-choices-entry">no</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">yes</span></p></li>
+      </ul>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-kafkaProducerTopic"></div>
+      <p class="ansible-option-title"><strong>kafkaProducerTopic</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-kafkaProducerTopic" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>Kafka Topic Name</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-keyword"></div>
       <p class="ansible-option-title"><strong>keyword</strong></p>
       <a class="ansibleOptionLink" href="#parameter-keyword" title="Permalink to this option"></a>
@@ -786,6 +937,71 @@ Parameters
   </tr>
   <tr class="row-odd">
     <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-oauth_auth_method"></div>
+      <p class="ansible-option-title"><strong>oauth_auth_method</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-oauth_auth_method" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>Authentication Method</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-oauth_client_id"></div>
+      <p class="ansible-option-title"><strong>oauth_client_id</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-oauth_client_id" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>Client ID</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-oauth_client_secret"></div>
+      <p class="ansible-option-title"><strong>oauth_client_secret</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-oauth_client_secret" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>Client Secret</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-oauth_scopes"></div>
+      <p class="ansible-option-title"><strong>oauth_scopes</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-oauth_scopes" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>OAuth Scope</p>
+    </div></td>
+  </tr>
+  <tr class="row-odd">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-oauth_token_url"></div>
+      <p class="ansible-option-title"><strong>oauth_token_url</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-oauth_token_url" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">string</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>OAuth Token URL</p>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-packetSize"></div>
       <p class="ansible-option-title"><strong>packetSize</strong></p>
       <a class="ansibleOptionLink" href="#parameter-packetSize" title="Permalink to this option"></a>
@@ -797,7 +1013,7 @@ Parameters
       <p>The packet size of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-parent"></div>
       <p class="ansible-option-title"><strong>parent</strong></p>
@@ -811,7 +1027,7 @@ Parameters
       <p>Only required if no <em>parent_name</em> specified.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-parent_name"></div>
       <p class="ansible-option-title"><strong>parent_name</strong></p>
@@ -825,7 +1041,7 @@ Parameters
       <p>Only required if no <em>parent</em> specified.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-port"></div>
       <p class="ansible-option-title"><strong>port</strong></p>
@@ -838,7 +1054,7 @@ Parameters
       <p>The port of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-proxy"></div>
       <p class="ansible-option-title"><strong>proxy</strong></p>
@@ -852,7 +1068,7 @@ Parameters
       <p>Only required if no <em>proxyId</em> specified.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-proxy/host"></div>
       <p class="ansible-option-title"><strong>host</strong></p>
@@ -866,7 +1082,7 @@ Parameters
       <p>Only required if no <em>proxyId</em> specified.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-indent"></div><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-proxy/port"></div>
       <p class="ansible-option-title"><strong>port</strong></p>
@@ -881,7 +1097,7 @@ Parameters
     </div></td>
   </tr>
 
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-proxyId"></div>
       <p class="ansible-option-title"><strong>proxyId</strong></p>
@@ -895,7 +1111,7 @@ Parameters
       <p>Only required if no <em>proxy</em> specified.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-radiusCalledStationId"></div>
       <p class="ansible-option-title"><strong>radiusCalledStationId</strong></p>
@@ -908,7 +1124,7 @@ Parameters
       <p>The radius called station id of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-radiusCallingStationId"></div>
       <p class="ansible-option-title"><strong>radiusCallingStationId</strong></p>
@@ -921,7 +1137,7 @@ Parameters
       <p>The radius calling station id of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-radiusPassword"></div>
       <p class="ansible-option-title"><strong>radiusPassword</strong></p>
@@ -934,7 +1150,7 @@ Parameters
       <p>The radius password of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-radiusSecret"></div>
       <p class="ansible-option-title"><strong>radiusSecret</strong></p>
@@ -947,7 +1163,7 @@ Parameters
       <p>The radius secret of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-radiusUsername"></div>
       <p class="ansible-option-title"><strong>radiusUsername</strong></p>
@@ -960,7 +1176,7 @@ Parameters
       <p>The radius username of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-resendInterval"></div>
       <p class="ansible-option-title"><strong>resendInterval</strong></p>
@@ -973,7 +1189,7 @@ Parameters
       <p>The heartbeat resend interval of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-odd">
+  <tr class="row-even">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-retryInterval"></div>
       <p class="ansible-option-title"><strong>retryInterval</strong></p>
@@ -986,7 +1202,7 @@ Parameters
       <p>The heartbeat retry interval of the monitor.</p>
     </div></td>
   </tr>
-  <tr class="row-even">
+  <tr class="row-odd">
     <td><div class="ansible-option-cell">
       <div class="ansibleOptionAnchor" id="parameter-state"></div>
       <p class="ansible-option-title"><strong>state</strong></p>
@@ -1007,6 +1223,19 @@ Parameters
         <li><p><span class="ansible-option-choices-entry">paused</span></p></li>
         <li><p><span class="ansible-option-choices-entry">resumed</span></p></li>
       </ul>
+    </div></td>
+  </tr>
+  <tr class="row-even">
+    <td><div class="ansible-option-cell">
+      <div class="ansibleOptionAnchor" id="parameter-timeout"></div>
+      <p class="ansible-option-title"><strong>timeout</strong></p>
+      <a class="ansibleOptionLink" href="#parameter-timeout" title="Permalink to this option"></a>
+      <p class="ansible-option-type-line">
+        <span class="ansible-option-type">integer</span>
+      </p>
+    </div></td>
+    <td><div class="ansible-option-cell">
+      <p>Request Timeout</p>
     </div></td>
   </tr>
   <tr class="row-odd">
@@ -1061,24 +1290,28 @@ Parameters
       <p>The type of the monitor.</p>
       <p class="ansible-option-line"><span class="ansible-option-choices">Choices:</span></p>
       <ul class="simple">
+        <li><p><span class="ansible-option-choices-entry">group</span></p></li>
         <li><p><span class="ansible-option-choices-entry">http</span></p></li>
         <li><p><span class="ansible-option-choices-entry">port</span></p></li>
         <li><p><span class="ansible-option-choices-entry">ping</span></p></li>
         <li><p><span class="ansible-option-choices-entry">keyword</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">json-query</span></p></li>
         <li><p><span class="ansible-option-choices-entry">grpc-keyword</span></p></li>
         <li><p><span class="ansible-option-choices-entry">dns</span></p></li>
         <li><p><span class="ansible-option-choices-entry">docker</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">real-browser</span></p></li>
         <li><p><span class="ansible-option-choices-entry">push</span></p></li>
         <li><p><span class="ansible-option-choices-entry">steam</span></p></li>
         <li><p><span class="ansible-option-choices-entry">gamedig</span></p></li>
         <li><p><span class="ansible-option-choices-entry">mqtt</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">kafka-producer</span></p></li>
         <li><p><span class="ansible-option-choices-entry">sqlserver</span></p></li>
         <li><p><span class="ansible-option-choices-entry">postgres</span></p></li>
         <li><p><span class="ansible-option-choices-entry">mysql</span></p></li>
         <li><p><span class="ansible-option-choices-entry">mongodb</span></p></li>
         <li><p><span class="ansible-option-choices-entry">radius</span></p></li>
         <li><p><span class="ansible-option-choices-entry">redis</span></p></li>
-        <li><p><span class="ansible-option-choices-entry">group</span></p></li>
+        <li><p><span class="ansible-option-choices-entry">tailscale-ping</span></p></li>
       </ul>
     </div></td>
   </tr>
